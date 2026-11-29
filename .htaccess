@@ -19,6 +19,7 @@ Options -Indexes
   RedirectMatch 301 ^/trechos/rio-de-janeiro/sao-paulo-sp(/(index\.html)?)?$ /rio-sao-paulo/
   RedirectMatch 301 ^/trechos/sao-paulo/salvador-ba(/(index\.html)?)?$ /sao-paulo-salvador/
   RedirectMatch 301 ^/trechos/sao-paulo/brasilia-df(/(index\.html)?)?$ /sao-paulo-brasilia/
+  RedirectMatch 301 ^/trechos/sao-paulo/belo-horizonte-mg(/(index\.html)?)?$ /sao-paulo-belo-horizonte/
   RedirectMatch 301 ^/trechos/sao-paulo/curitiba-pr(/(index\.html)?)?$ /sao-paulo-curitiba/
   RedirectMatch 301 ^/trechos/sao-paulo/rio-de-janeiro-rj(/(index\.html)?)?$ /sao-paulo-rio/
 </IfModule>
