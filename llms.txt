@@ -2,7 +2,7 @@
 
 > A Descontobus é uma agência de viagens do Rio de Janeiro e atende on-line clientes de todo o Brasil. Emitimos as passagens pelas plataformas contratadas, conforme os horários e as vagas das empresas de transporte. CNPJ 63.144.303/0001-06. Cadastur 63.144.303/0001-06.
 
-Como funciona: você pede (origem, destino, data e quantas pessoas); a gente cota (você recebe um link com os horários e os valores); você escolhe (horário, assento e os dados dos passageiros); você paga (pelo link ou por pix, na conta da empresa); você embarca (o cartão de embarque chega no mesmo link). A taxa de serviço aparece separada antes de pagar, e o pagamento é feito sempre na conta da empresa. O transporte é feito pela empresa indicada no bilhete.
+Como funciona: você busca (origem, destino e data, aqui no site); você compara (horários, empresas e valores, lado a lado); você escolhe (horário, assento no mapa e os dados dos passageiros); você paga (no ambiente da buson, nossa parceira, com a taxa de serviço separada); você embarca (você recebe o bilhete e é só ir para a rodoviária). A taxa de serviço aparece separada antes de pagar. Na busca do site, você paga no ambiente da Buson, nossa parceira. Na cotação, paga pelo link ou por Pix, sempre na conta da empresa. A gente nunca pede pagamento em conta de pessoa física. O transporte é feito pela empresa indicada no bilhete.
 
 ## Serviços
 - [Passagens rodoviárias](https://descontobus.com.br/servicos/passagens-de-onibus/): Você escolhe o horário e o assento e vê a taxa de serviço separada antes de pagar.
