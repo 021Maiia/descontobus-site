@@ -494,3 +494,11 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 @media only screen and (max-width:360px){.js-nav .hd .wrap{gap:8px}.js-nav .hd .btn{padding:0 10px;font-size:14px;height:44px}.js-nav .hd .logo img{height:40px}} /* v1.64.0: logo, Comprar e menu numa linha até 320 px */
 @media (hover:none){.ofr:hover,.tile:hover,.why article:hover,.relcta:hover,.gcard:hover,.ptn span:hover{transform:none}.why article:hover .wimg img,.rcard:hover img{transform:none}}
 @media (max-width:760px){.tiles.main3{grid-template-columns:1fr}.tiles.main3 .tile span{display:block}.tiles.main3 .tile .ic{display:inline-flex}}
+/* v1.179.0: chat de dúvidas (o painel e o resto do estilo chegam com o assets/chat.js, só quando a pessoa toca) */
+.chat-fab{position:fixed;left:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:12px 18px 12px 14px;font:700 16px Barlow,Arial,sans-serif;box-shadow:0 10px 26px rgba(1,6,43,.3);cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.chat-fab:hover{background:var(--royal)}
+.chat-fab:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.chat-fab svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.chat-fab[aria-expanded=true]{display:none}
+.cb-inline{min-height:120px}
+@media print{.chat-fab{display:none}}
