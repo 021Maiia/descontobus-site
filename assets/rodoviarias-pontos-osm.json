@@ -1,0 +1,3944 @@
+{
+ "aviso": "Base derivada do OpenStreetMap, com alterações da Descontobus Brasil. Dados © colaboradores do OpenStreetMap, disponíveis sob a Open Database License (ODbL) 1.0.",
+ "licenca": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "direitos": "https://www.openstreetmap.org/copyright",
+ "total": 492,
+ "pontos": [
+  {
+   "osm_id": "way/607508665",
+   "nome": "Rodoviária Internacional de Rio Branco",
+   "cidade": "Rio Branco",
+   "uf": "AC",
+   "lat": -10.0151,
+   "lng": -67.8041
+  },
+  {
+   "osm_id": "way/775841030",
+   "nome": "Rodoviária de Arapiraca",
+   "cidade": "Arapiraca",
+   "uf": "AL",
+   "lat": -9.75808,
+   "lng": -36.64545
+  },
+  {
+   "osm_id": "node/5784334611",
+   "nome": "Estação Rodoviária de Delmiro Gouveia",
+   "cidade": "Delmiro Gouveia",
+   "uf": "AL",
+   "lat": -9.38835,
+   "lng": -37.98862
+  },
+  {
+   "osm_id": "way/688253952",
+   "nome": "Terminal Rodoviário de Maceió",
+   "cidade": "Maceió",
+   "uf": "AL",
+   "lat": -9.64616,
+   "lng": -35.72559
+  },
+  {
+   "osm_id": "node/6137616496",
+   "nome": "Terminal Rodoviário de Penedo",
+   "cidade": "Penedo",
+   "uf": "AL",
+   "lat": -10.29424,
+   "lng": -36.5836
+  },
+  {
+   "osm_id": "way/198152356",
+   "nome": "Terminal Rodoviário de São Miguel dos Campos",
+   "cidade": "São Miguel dos Campos",
+   "uf": "AL",
+   "lat": -9.77961,
+   "lng": -36.10551
+  },
+  {
+   "osm_id": "node/7787467627",
+   "nome": "Rodoviária Municipal Dr. Carlos Povina Cavalcanti",
+   "cidade": "União dos Palmares",
+   "uf": "AL",
+   "lat": -9.15939,
+   "lng": -36.03199
+  },
+  {
+   "osm_id": "node/6366409231",
+   "nome": "Rodoviária de Itacoatiara",
+   "cidade": "Itacoatiara",
+   "uf": "AM",
+   "lat": -3.1361,
+   "lng": -58.44559
+  },
+  {
+   "osm_id": "way/496534317",
+   "nome": "Terminal Rodoviário Engenheiro Huascar Angelim",
+   "cidade": "Manaus",
+   "uf": "AM",
+   "lat": -3.0746,
+   "lng": -60.0255
+  },
+  {
+   "osm_id": "node/13294596285",
+   "nome": "Terminal Rodoviário de Laranjal do Jari",
+   "cidade": "Laranjal do Jari",
+   "uf": "AP",
+   "lat": -0.8373,
+   "lng": -52.51637
+  },
+  {
+   "osm_id": "way/1125486477",
+   "nome": "Terminal Rodoviário de Macapá",
+   "cidade": "Macapá",
+   "uf": "AP",
+   "lat": 0.07317,
+   "lng": -51.05448
+  },
+  {
+   "osm_id": "way/1032634736",
+   "nome": "Terminal Rodoviário de Santana",
+   "cidade": "Santana",
+   "uf": "AP",
+   "lat": -0.0394,
+   "lng": -51.1652
+  },
+  {
+   "osm_id": "way/665568401",
+   "nome": "Terminal Rodoviário Clériston Andrade",
+   "cidade": "Alagoinhas",
+   "uf": "BA",
+   "lat": -12.15092,
+   "lng": -38.40096
+  },
+  {
+   "osm_id": "way/543788291",
+   "nome": "Terminal Rodoviário de Araci",
+   "cidade": "Araci",
+   "uf": "BA",
+   "lat": -11.34183,
+   "lng": -38.96093
+  },
+  {
+   "osm_id": "node/11191611967",
+   "nome": "Terminal Rodoviário da Barra",
+   "cidade": "Barra",
+   "uf": "BA",
+   "lat": -11.09069,
+   "lng": -43.1386
+  },
+  {
+   "osm_id": "way/1179804889",
+   "nome": "Rodoviária de Barreiras",
+   "cidade": "Barreiras",
+   "uf": "BA",
+   "lat": -12.127,
+   "lng": -45.01832
+  },
+  {
+   "osm_id": "way/1120785271",
+   "nome": "Terminal Rodoviário de Bom Jesus da Lapa",
+   "cidade": "Bom Jesus da Lapa",
+   "uf": "BA",
+   "lat": -13.24997,
+   "lng": -43.37439
+  },
+  {
+   "osm_id": "way/109882208",
+   "nome": "Terminal Rodoviário de Brumado",
+   "cidade": "Brumado",
+   "uf": "BA",
+   "lat": -14.21949,
+   "lng": -41.68718
+  },
+  {
+   "osm_id": "relation/5383740",
+   "nome": "Terminal Rodoviário de Caetité",
+   "cidade": "Caetité",
+   "uf": "BA",
+   "lat": -14.06539,
+   "lng": -42.4903
+  },
+  {
+   "osm_id": "way/100266212",
+   "nome": "Rodoviária de Camaçari",
+   "cidade": "Camaçari",
+   "uf": "BA",
+   "lat": -12.70177,
+   "lng": -38.31919
+  },
+  {
+   "osm_id": "way/666621400",
+   "nome": "Terminal Rodoviário de Campo Formoso",
+   "cidade": "Campo Formoso",
+   "uf": "BA",
+   "lat": -10.50975,
+   "lng": -40.32738
+  },
+  {
+   "osm_id": "node/13507682474",
+   "nome": "Terminal Rodoviário de Casa Nova",
+   "cidade": "Casa Nova",
+   "uf": "BA",
+   "lat": -9.16964,
+   "lng": -40.97261
+  },
+  {
+   "osm_id": "node/7787467661",
+   "nome": "Terminal Rodoviário de Catu",
+   "cidade": "Catu",
+   "uf": "BA",
+   "lat": -12.36786,
+   "lng": -38.38437
+  },
+  {
+   "osm_id": "way/235414151",
+   "nome": "Terminal Rodoviário de Conceição do Coité",
+   "cidade": "Conceição do Coité",
+   "uf": "BA",
+   "lat": -11.57017,
+   "lng": -39.27535
+  },
+  {
+   "osm_id": "way/196972906",
+   "nome": "Terminal Rodoviário de Cruz das Almas",
+   "cidade": "Cruz das Almas",
+   "uf": "BA",
+   "lat": -12.66421,
+   "lng": -39.11291
+  },
+  {
+   "osm_id": "way/699538234",
+   "nome": "Rodoviária de Euclides da Cunha",
+   "cidade": "Euclides da Cunha",
+   "uf": "BA",
+   "lat": -10.50294,
+   "lng": -39.0106
+  },
+  {
+   "osm_id": "way/49787994",
+   "nome": "Terminal Rodoviário de Eunápolis",
+   "cidade": "Eunápolis",
+   "uf": "BA",
+   "lat": -16.37091,
+   "lng": -39.56002
+  },
+  {
+   "osm_id": "way/87285848",
+   "nome": "Terminal Rodoviário de Feira de Santana",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "lat": -12.2593,
+   "lng": -38.9582
+  },
+  {
+   "osm_id": "way/242981826",
+   "nome": "Terminal Rodoviário de Guanambi",
+   "cidade": "Guanambi",
+   "uf": "BA",
+   "lat": -14.2124,
+   "lng": -42.76485
+  },
+  {
+   "osm_id": "way/119858357",
+   "nome": "Terminal Rodoviário de Ilhéus",
+   "cidade": "Ilhéus",
+   "uf": "BA",
+   "lat": -14.79676,
+   "lng": -39.05871
+  },
+  {
+   "osm_id": "way/97095648",
+   "nome": "Terminal Rodoviário de Irecê",
+   "cidade": "Irecê",
+   "uf": "BA",
+   "lat": -11.30274,
+   "lng": -41.84853
+  },
+  {
+   "osm_id": "way/268205158",
+   "nome": "Rodoviária de Itaberaba",
+   "cidade": "Itaberaba",
+   "uf": "BA",
+   "lat": -12.53118,
+   "lng": -40.3038
+  },
+  {
+   "osm_id": "way/119858361",
+   "nome": "Terminal Rodoviário Francisco Ferreira da Silva",
+   "cidade": "Itabuna",
+   "uf": "BA",
+   "lat": -14.79242,
+   "lng": -39.28288
+  },
+  {
+   "osm_id": "node/13047533781",
+   "nome": "Terminal Rodoviário de Itacaré",
+   "cidade": "Itacaré",
+   "uf": "BA",
+   "lat": -14.28162,
+   "lng": -38.99522
+  },
+  {
+   "osm_id": "way/1222653588",
+   "nome": "Rodoviária de Itamaraju",
+   "cidade": "Itamaraju",
+   "uf": "BA",
+   "lat": -17.03355,
+   "lng": -39.53214
+  },
+  {
+   "osm_id": "way/106982689",
+   "nome": "Rodoviária de Itapetinga",
+   "cidade": "Itapetinga",
+   "uf": "BA",
+   "lat": -15.24186,
+   "lng": -40.23507
+  },
+  {
+   "osm_id": "way/435647134",
+   "nome": "Terminal Rodoviário de Jacobina",
+   "cidade": "Jacobina",
+   "uf": "BA",
+   "lat": -11.18457,
+   "lng": -40.52096
+  },
+  {
+   "osm_id": "way/1290338169",
+   "nome": "Terminal Rodoviário de Jaguaquara",
+   "cidade": "Jaguaquara",
+   "uf": "BA",
+   "lat": -13.52606,
+   "lng": -39.97117
+  },
+  {
+   "osm_id": "node/7787467648",
+   "nome": "Rodoviária de Jequié",
+   "cidade": "Jequié",
+   "uf": "BA",
+   "lat": -13.86128,
+   "lng": -40.08907
+  },
+  {
+   "osm_id": "way/174523844",
+   "nome": "Rodoviária de Juazeiro",
+   "cidade": "Juazeiro",
+   "uf": "BA",
+   "lat": -9.4372,
+   "lng": -40.4968
+  },
+  {
+   "osm_id": "way/197022709",
+   "nome": "Terminal Rodoviário de Lençóis",
+   "cidade": "Lençóis",
+   "uf": "BA",
+   "lat": -12.56038,
+   "lng": -41.39172
+  },
+  {
+   "osm_id": "way/1374309129",
+   "nome": "Terminal Rodoviário de Livramento de Nossa Senhora",
+   "cidade": "Livramento de Nossa Senhora",
+   "uf": "BA",
+   "lat": -13.65681,
+   "lng": -41.84848
+  },
+  {
+   "osm_id": "way/542581581",
+   "nome": "Rodoviária de Luís Eduardo Magalhães",
+   "cidade": "Luís Eduardo Magalhães",
+   "uf": "BA",
+   "lat": -12.09578,
+   "lng": -45.81093
+  },
+  {
+   "osm_id": "node/5116515438",
+   "nome": "Rodoviária de Macaúbas",
+   "cidade": "Macaúbas",
+   "uf": "BA",
+   "lat": -13.01397,
+   "lng": -42.68716
+  },
+  {
+   "osm_id": "node/2541870389",
+   "nome": "Terminal Rodoviário de Paulo Afonso",
+   "cidade": "Paulo Afonso",
+   "uf": "BA",
+   "lat": -9.39888,
+   "lng": -38.23193
+  },
+  {
+   "osm_id": "way/50834768",
+   "nome": "Rodoviária de Porto Seguro",
+   "cidade": "Porto Seguro",
+   "uf": "BA",
+   "lat": -16.4371,
+   "lng": -39.06953
+  },
+  {
+   "osm_id": "way/554251412",
+   "nome": "Terminal Rodoviário de Ribeira do Pombal",
+   "cidade": "Ribeira do Pombal",
+   "uf": "BA",
+   "lat": -10.84204,
+   "lng": -38.53198
+  },
+  {
+   "osm_id": "relation/20182819",
+   "nome": "Nova Rodoviária de Salvador (Águas Claras)",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "lat": -12.8967,
+   "lng": -38.4449
+  },
+  {
+   "osm_id": "way/567100650",
+   "nome": "Terminal Rodoviário de Santo Amaro",
+   "cidade": "Santo Amaro",
+   "uf": "BA",
+   "lat": -12.55547,
+   "lng": -38.70309
+  },
+  {
+   "osm_id": "way/718234817",
+   "nome": "Rodoviária de Santo Antônio de Jesus",
+   "cidade": "Santo Antônio de Jesus",
+   "uf": "BA",
+   "lat": -12.97953,
+   "lng": -39.28118
+  },
+  {
+   "osm_id": "way/925187625",
+   "nome": "Terminal Rodoviário de Senhor do Bonfim",
+   "cidade": "Senhor do Bonfim",
+   "uf": "BA",
+   "lat": -10.4485,
+   "lng": -40.18572
+  },
+  {
+   "osm_id": "way/825194283",
+   "nome": "Terminal Rodoviário de Tucano",
+   "cidade": "Tucano",
+   "uf": "BA",
+   "lat": -10.96149,
+   "lng": -38.78854
+  },
+  {
+   "osm_id": "way/517767541",
+   "nome": "Terminal Rodoviário de Valença",
+   "cidade": "Valença",
+   "uf": "BA",
+   "lat": -13.37588,
+   "lng": -39.0768
+  },
+  {
+   "osm_id": "way/517767541",
+   "nome": "Valença: rodoviária e terminal marítimo (acesso ao Morro de São Paulo)",
+   "cidade": "Valença (Morro de São Paulo)",
+   "uf": "BA",
+   "lat": -13.37588,
+   "lng": -39.0768
+  },
+  {
+   "osm_id": "way/104742572",
+   "nome": "Terminal Rodoviário de Vitória da Conquista",
+   "cidade": "Vitória da Conquista",
+   "uf": "BA",
+   "lat": -14.87986,
+   "lng": -40.85436
+  },
+  {
+   "osm_id": "way/729079384",
+   "nome": "Rodoviária Municipal de Acaraú",
+   "cidade": "Acaraú",
+   "uf": "CE",
+   "lat": -2.88611,
+   "lng": -40.1186
+  },
+  {
+   "osm_id": "node/4872091171",
+   "nome": "Terminal Rodoviário Assis Nogueira",
+   "cidade": "Aracati",
+   "uf": "CE",
+   "lat": -4.57132,
+   "lng": -37.77431
+  },
+  {
+   "osm_id": "way/1183426760",
+   "nome": "Rodoviária Municipal de Beberibe",
+   "cidade": "Beberibe",
+   "uf": "CE",
+   "lat": -4.17909,
+   "lng": -38.13156
+  },
+  {
+   "osm_id": "way/219169581",
+   "nome": "Terminal Rodoviário de Brejo Santo",
+   "cidade": "Brejo Santo",
+   "uf": "CE",
+   "lat": -7.47935,
+   "lng": -38.98079
+  },
+  {
+   "osm_id": "way/130660923",
+   "nome": "Terminal Rodoviário José Maria Veras",
+   "cidade": "Camocim",
+   "uf": "CE",
+   "lat": -2.9002,
+   "lng": -40.84667
+  },
+  {
+   "osm_id": "way/441617237",
+   "nome": "Rodoviária Municipal de Canindé",
+   "cidade": "Canindé",
+   "uf": "CE",
+   "lat": -4.3469,
+   "lng": -39.31066
+  },
+  {
+   "osm_id": "node/7787467658",
+   "nome": "Rodoviária de Crateús",
+   "cidade": "Crateús",
+   "uf": "CE",
+   "lat": -5.18811,
+   "lng": -40.67258
+  },
+  {
+   "osm_id": "node/7787467677",
+   "nome": "Rodoviária de Crato",
+   "cidade": "Crato",
+   "uf": "CE",
+   "lat": -7.22915,
+   "lng": -39.39761
+  },
+  {
+   "osm_id": "way/1093711036",
+   "nome": "Terminal Rodoviário Engenheiro João Thomé",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "lat": -3.7575,
+   "lng": -38.5308
+  },
+  {
+   "osm_id": "way/701984406",
+   "nome": "Rodoviária de Iguatu",
+   "cidade": "Iguatu",
+   "uf": "CE",
+   "lat": -6.36306,
+   "lng": -39.30205
+  },
+  {
+   "osm_id": "way/593484449",
+   "nome": "Terminal Rodoviário Deputado Danúsio Barroso",
+   "cidade": "Itapipoca",
+   "uf": "CE",
+   "lat": -3.49762,
+   "lng": -39.5774
+  },
+  {
+   "osm_id": "relation/3163383",
+   "nome": "Terminal Rodoviário de Juazeiro do Norte",
+   "cidade": "Juazeiro do Norte",
+   "uf": "CE",
+   "lat": -7.22653,
+   "lng": -39.32258
+  },
+  {
+   "osm_id": "way/199426146",
+   "nome": "Terminal Rodoviário de Limoeiro do Norte",
+   "cidade": "Limoeiro do Norte",
+   "uf": "CE",
+   "lat": -5.15128,
+   "lng": -38.1005
+  },
+  {
+   "osm_id": "relation/8016219",
+   "nome": "Terminal Rodoviário de Maranguape",
+   "cidade": "Maranguape",
+   "uf": "CE",
+   "lat": -3.89448,
+   "lng": -38.68191
+  },
+  {
+   "osm_id": "way/554998431",
+   "nome": "Terminal Rodoviário de Morada Nova",
+   "cidade": "Morada Nova",
+   "uf": "CE",
+   "lat": -5.11335,
+   "lng": -38.36599
+  },
+  {
+   "osm_id": "way/394341881",
+   "nome": "Rodoviária de Quixadá",
+   "cidade": "Quixadá",
+   "uf": "CE",
+   "lat": -4.97294,
+   "lng": -39.01643
+  },
+  {
+   "osm_id": "way/243011025",
+   "nome": "Terminal Rodoviário de Russas",
+   "cidade": "Russas",
+   "uf": "CE",
+   "lat": -4.9493,
+   "lng": -37.98937
+  },
+  {
+   "osm_id": "way/1197563411",
+   "nome": "Terminal Rodoviário Lima Botelho",
+   "cidade": "São Benedito",
+   "uf": "CE",
+   "lat": -4.04648,
+   "lng": -40.86345
+  },
+  {
+   "osm_id": "way/469214965",
+   "nome": "Terminal Rodoviário de Sobral",
+   "cidade": "Sobral",
+   "uf": "CE",
+   "lat": -3.6934,
+   "lng": -40.351
+  },
+  {
+   "osm_id": "node/8630840929",
+   "nome": "Terminal Rodoviário Vereador Luis Cavalcante Mota",
+   "cidade": "Tauá",
+   "uf": "CE",
+   "lat": -6.01267,
+   "lng": -40.29388
+  },
+  {
+   "osm_id": "relation/6419363",
+   "nome": "Rodoviária Interestadual de Brasília",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "lat": -15.83043,
+   "lng": -47.94949
+  },
+  {
+   "osm_id": "node/6632634108",
+   "nome": "Rodoviária do Plano Piloto (ponto de embarque)",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "lat": -15.79327,
+   "lng": -47.88262
+  },
+  {
+   "osm_id": "way/281977489",
+   "nome": "Terminal Rodoviário João Ubaldo do Nascimento",
+   "cidade": "Aracruz",
+   "uf": "ES",
+   "lat": -19.82186,
+   "lng": -40.2771
+  },
+  {
+   "osm_id": "way/136812897",
+   "nome": "Rodoviária de Cachoeiro de Itapemirim",
+   "cidade": "Cachoeiro de Itapemirim",
+   "uf": "ES",
+   "lat": -20.85464,
+   "lng": -41.11739
+  },
+  {
+   "osm_id": "way/232783569",
+   "nome": "Estação Rodoviária de Colatina",
+   "cidade": "Colatina",
+   "uf": "ES",
+   "lat": -19.53348,
+   "lng": -40.62816
+  },
+  {
+   "osm_id": "way/393905928",
+   "nome": "Rodoviária de Guarapari (RodoShopping)",
+   "cidade": "Guarapari",
+   "uf": "ES",
+   "lat": -20.62837,
+   "lng": -40.52591
+  },
+  {
+   "osm_id": "way/159204328",
+   "nome": "Rodoviária Unimar",
+   "cidade": "Linhares",
+   "uf": "ES",
+   "lat": -19.40589,
+   "lng": -40.06467
+  },
+  {
+   "osm_id": "way/548921127",
+   "nome": "Terminal Rodoviário de Nova Venécia",
+   "cidade": "Nova Venécia",
+   "uf": "ES",
+   "lat": -18.70807,
+   "lng": -40.40106
+  },
+  {
+   "osm_id": "way/542807665",
+   "nome": "Rodoviária de São Mateus",
+   "cidade": "São Mateus",
+   "uf": "ES",
+   "lat": -18.71571,
+   "lng": -39.8569
+  },
+  {
+   "osm_id": "way/1583214757",
+   "nome": "Terminal Rodoviário de Vila Velha",
+   "cidade": "Vila Velha",
+   "uf": "ES",
+   "lat": -20.39079,
+   "lng": -40.32155
+  },
+  {
+   "osm_id": "node/2434573274",
+   "nome": "Terminal Rodoviário de Vitória (Carlos Alberto V. Campos)",
+   "cidade": "Vitória",
+   "uf": "ES",
+   "lat": -20.322,
+   "lng": -40.3516
+  },
+  {
+   "osm_id": "way/1089979274",
+   "nome": "Rodoviária de Águas Lindas de Goiás",
+   "cidade": "Águas Lindas de Goiás",
+   "uf": "GO",
+   "lat": -15.71459,
+   "lng": -48.28851
+  },
+  {
+   "osm_id": "node/2602377379",
+   "nome": "Rodoviária de Alto Paraíso de Goiás",
+   "cidade": "Alto Paraíso de Goiás",
+   "uf": "GO",
+   "lat": -14.13483,
+   "lng": -47.51973
+  },
+  {
+   "osm_id": "way/131268884",
+   "nome": "Terminal Rodoviário Josias Moreira Braga",
+   "cidade": "Anápolis",
+   "uf": "GO",
+   "lat": -16.32281,
+   "lng": -48.946
+  },
+  {
+   "osm_id": "way/834820907",
+   "nome": "Rodoviária de Aparecida de Goiânia",
+   "cidade": "Aparecida de Goiânia",
+   "uf": "GO",
+   "lat": -16.83395,
+   "lng": -49.24641
+  },
+  {
+   "osm_id": "way/250009984",
+   "nome": "Terminal Rodoviário de Caldas Novas",
+   "cidade": "Caldas Novas",
+   "uf": "GO",
+   "lat": -17.75657,
+   "lng": -48.63066
+  },
+  {
+   "osm_id": "way/1265415877",
+   "nome": "Terminal Rodoviário de Cristalina",
+   "cidade": "Cristalina",
+   "uf": "GO",
+   "lat": -16.76462,
+   "lng": -47.61393
+  },
+  {
+   "osm_id": "way/304779103",
+   "nome": "Terminal Rodoviário de Formosa",
+   "cidade": "Formosa",
+   "uf": "GO",
+   "lat": -15.55077,
+   "lng": -47.33758
+  },
+  {
+   "osm_id": "way/1272923677",
+   "nome": "Rodoviária de Goianésia",
+   "cidade": "Goianésia",
+   "uf": "GO",
+   "lat": -15.31969,
+   "lng": -49.11699
+  },
+  {
+   "osm_id": "way/1387058479",
+   "nome": "Terminal Rodoviário de Goiânia",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "lat": -16.65941,
+   "lng": -49.25964
+  },
+  {
+   "osm_id": "node/2830651090",
+   "nome": "Rodoviária Campinas (ponto de embarque)",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "lat": -16.66751,
+   "lng": -49.30366
+  },
+  {
+   "osm_id": "way/358724910",
+   "nome": "Terminal Rodoviário de Itumbiara",
+   "cidade": "Itumbiara",
+   "uf": "GO",
+   "lat": -18.40302,
+   "lng": -49.21119
+  },
+  {
+   "osm_id": "way/776094704",
+   "nome": "Rodoviária de Jataí",
+   "cidade": "Jataí",
+   "uf": "GO",
+   "lat": -17.91238,
+   "lng": -51.72296
+  },
+  {
+   "osm_id": "node/7295386981",
+   "nome": "Terminal Rodoviário de Luziânia",
+   "cidade": "Luziânia",
+   "uf": "GO",
+   "lat": -16.25886,
+   "lng": -47.95936
+  },
+  {
+   "osm_id": "way/734783565",
+   "nome": "Rodoviária de Mineiros",
+   "cidade": "Mineiros",
+   "uf": "GO",
+   "lat": -17.56611,
+   "lng": -52.56133
+  },
+  {
+   "osm_id": "way/250775684",
+   "nome": "Terminal Rodoviário de Pirenópolis",
+   "cidade": "Pirenópolis",
+   "uf": "GO",
+   "lat": -15.8515,
+   "lng": -48.96353
+  },
+  {
+   "osm_id": "node/4355850324",
+   "nome": "Rodoviária de Planaltina",
+   "cidade": "Planaltina",
+   "uf": "GO",
+   "lat": -15.43485,
+   "lng": -47.61083
+  },
+  {
+   "osm_id": "way/654526709",
+   "nome": "Terminal Rodoviário de Rio Verde",
+   "cidade": "Rio Verde",
+   "uf": "GO",
+   "lat": -17.79991,
+   "lng": -50.94318
+  },
+  {
+   "osm_id": "way/767392603",
+   "nome": "Terminal Rodoviário de Trindade",
+   "cidade": "Trindade",
+   "uf": "GO",
+   "lat": -16.65073,
+   "lng": -49.48997
+  },
+  {
+   "osm_id": "node/7787467676",
+   "nome": "Terminal Rodoviário de Açailândia",
+   "cidade": "Açailândia",
+   "uf": "MA",
+   "lat": -4.95184,
+   "lng": -47.49973
+  },
+  {
+   "osm_id": "way/628338241",
+   "nome": "Terminal Rodoviário Municipal de Balsas - Moizemar Pires Coelho",
+   "cidade": "Balsas",
+   "uf": "MA",
+   "lat": -7.52119,
+   "lng": -46.03745
+  },
+  {
+   "osm_id": "way/621651810",
+   "nome": "Terminal Rodoviário Raimundo Pacheco",
+   "cidade": "Barra do Corda",
+   "uf": "MA",
+   "lat": -5.50744,
+   "lng": -45.23853
+  },
+  {
+   "osm_id": "way/256874436",
+   "nome": "Terminal Rodoviário de Caxias",
+   "cidade": "Caxias",
+   "uf": "MA",
+   "lat": -4.88175,
+   "lng": -43.34624
+  },
+  {
+   "osm_id": "node/14266279101",
+   "nome": "Rodoviária Municipal de Chapadinha",
+   "cidade": "Chapadinha",
+   "uf": "MA",
+   "lat": -3.74882,
+   "lng": -43.37195
+  },
+  {
+   "osm_id": "way/547923297",
+   "nome": "Terminal Rodoviário de Grajaú",
+   "cidade": "Grajaú",
+   "uf": "MA",
+   "lat": -5.81561,
+   "lng": -46.13507
+  },
+  {
+   "osm_id": "way/227451477",
+   "nome": "Estação Rodoviária Governador Jackson Lago",
+   "cidade": "Imperatriz",
+   "uf": "MA",
+   "lat": -5.50347,
+   "lng": -47.46901
+  },
+  {
+   "osm_id": "way/253874447",
+   "nome": "Terminal Rodoviário de Santa Inês",
+   "cidade": "Santa Inês",
+   "uf": "MA",
+   "lat": -3.66413,
+   "lng": -45.38999
+  },
+  {
+   "osm_id": "way/46218154",
+   "nome": "Terminal Rodoviário de São Luís",
+   "cidade": "São Luís",
+   "uf": "MA",
+   "lat": -2.5636,
+   "lng": -44.2448
+  },
+  {
+   "osm_id": "way/515120511",
+   "nome": "Terminal Rodoviário Gov. Nunes Freire",
+   "cidade": "Timon",
+   "uf": "MA",
+   "lat": -5.09009,
+   "lng": -42.83449
+  },
+  {
+   "osm_id": "node/6271647885",
+   "nome": "Terminal Rodoviário de Tutóia",
+   "cidade": "Tutóia",
+   "uf": "MA",
+   "lat": -2.765,
+   "lng": -42.27852
+  },
+  {
+   "osm_id": "relation/8535679",
+   "nome": "Terminal Rodoviário de Alfenas",
+   "cidade": "Alfenas",
+   "uf": "MG",
+   "lat": -21.45059,
+   "lng": -45.9488
+  },
+  {
+   "osm_id": "way/320332570",
+   "nome": "Terminal Rodoviário de Araxá",
+   "cidade": "Araxá",
+   "uf": "MG",
+   "lat": -19.58474,
+   "lng": -46.94279
+  },
+  {
+   "osm_id": "way/246780801",
+   "nome": "Estação Rodoviária de Barbacena",
+   "cidade": "Barbacena",
+   "uf": "MG",
+   "lat": -21.212,
+   "lng": -43.75126
+  },
+  {
+   "osm_id": "way/29193607",
+   "nome": "Terminal Rodoviário de Belo Horizonte (Governador Israel Pinheiro)",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "lat": -19.9138,
+   "lng": -43.9419
+  },
+  {
+   "osm_id": "relation/18983848",
+   "nome": "Terminal Rodoviário de Betim",
+   "cidade": "Betim",
+   "uf": "MG",
+   "lat": -19.96275,
+   "lng": -44.16229
+  },
+  {
+   "osm_id": "way/649154174",
+   "nome": "Rodoviária de Bocaiúva",
+   "cidade": "Bocaiúva",
+   "uf": "MG",
+   "lat": -17.11109,
+   "lng": -43.8207
+  },
+  {
+   "osm_id": "way/284497888",
+   "nome": "Rodoviária de Bom Despacho",
+   "cidade": "Bom Despacho",
+   "uf": "MG",
+   "lat": -19.73458,
+   "lng": -45.25275
+  },
+  {
+   "osm_id": "way/786907618",
+   "nome": "Terminal Rodoviário de Campo Belo",
+   "cidade": "Campo Belo",
+   "uf": "MG",
+   "lat": -20.89201,
+   "lng": -45.26583
+  },
+  {
+   "osm_id": "way/252781681",
+   "nome": "Terminal Rodoviário de Caratinga",
+   "cidade": "Caratinga",
+   "uf": "MG",
+   "lat": -19.79658,
+   "lng": -42.13868
+  },
+  {
+   "osm_id": "way/549400947",
+   "nome": "Rodoviária de Cataguases",
+   "cidade": "Cataguases",
+   "uf": "MG",
+   "lat": -21.39179,
+   "lng": -42.69021
+  },
+  {
+   "osm_id": "way/196782362",
+   "nome": "Terminal Rodoviário de Congonhas",
+   "cidade": "Congonhas",
+   "uf": "MG",
+   "lat": -20.51125,
+   "lng": -43.84299
+  },
+  {
+   "osm_id": "way/190101436",
+   "nome": "Rodoviária de Conselheiro Lafaiete",
+   "cidade": "Conselheiro Lafaiete",
+   "uf": "MG",
+   "lat": -20.65804,
+   "lng": -43.79161
+  },
+  {
+   "osm_id": "way/255793350",
+   "nome": "Terminal Rodoviário de Coronel Fabriciano",
+   "cidade": "Coronel Fabriciano",
+   "uf": "MG",
+   "lat": -19.52893,
+   "lng": -42.62303
+  },
+  {
+   "osm_id": "way/491352729",
+   "nome": "Terminal Rodoviário Intermunicipal de Curvelo",
+   "cidade": "Curvelo",
+   "uf": "MG",
+   "lat": -18.76075,
+   "lng": -44.42736
+  },
+  {
+   "osm_id": "way/395265869",
+   "nome": "Terminal Rodoviário de Diamantina",
+   "cidade": "Diamantina",
+   "uf": "MG",
+   "lat": -18.24689,
+   "lng": -43.60091
+  },
+  {
+   "osm_id": "way/481076783",
+   "nome": "Terminal Rodoviário de Divinópolis",
+   "cidade": "Divinópolis",
+   "uf": "MG",
+   "lat": -20.12786,
+   "lng": -44.88481
+  },
+  {
+   "osm_id": "way/631851031",
+   "nome": "Terminal Rodoviário de Formiga",
+   "cidade": "Formiga",
+   "uf": "MG",
+   "lat": -20.46781,
+   "lng": -45.43232
+  },
+  {
+   "osm_id": "way/888765066",
+   "nome": "Terminal Rodoviário de Frutal",
+   "cidade": "Frutal",
+   "uf": "MG",
+   "lat": -20.0176,
+   "lng": -48.9313
+  },
+  {
+   "osm_id": "way/379024369",
+   "nome": "Estação Rodoviária de Governador Valadares",
+   "cidade": "Governador Valadares",
+   "uf": "MG",
+   "lat": -18.85914,
+   "lng": -41.9462
+  },
+  {
+   "osm_id": "relation/12326438",
+   "nome": "Terminal Rodoviário de Guaxupé",
+   "cidade": "Guaxupé",
+   "uf": "MG",
+   "lat": -21.30544,
+   "lng": -46.72507
+  },
+  {
+   "osm_id": "way/549958620",
+   "nome": "Terminal Rodoviário de Ipatinga",
+   "cidade": "Ipatinga",
+   "uf": "MG",
+   "lat": -19.4806,
+   "lng": -42.52366
+  },
+  {
+   "osm_id": "node/9534939163",
+   "nome": "Terminal Rodoviário de Itabirito",
+   "cidade": "Itabirito",
+   "uf": "MG",
+   "lat": -20.26198,
+   "lng": -43.78493
+  },
+  {
+   "osm_id": "way/390856969",
+   "nome": "Terminal Rodoviário de Itajubá",
+   "cidade": "Itajubá",
+   "uf": "MG",
+   "lat": -22.42371,
+   "lng": -45.46063
+  },
+  {
+   "osm_id": "way/476360890",
+   "nome": "Rodoviária Municipal de Itaúna",
+   "cidade": "Itaúna",
+   "uf": "MG",
+   "lat": -20.07157,
+   "lng": -44.57064
+  },
+  {
+   "osm_id": "way/331268468",
+   "nome": "Terminal Rodoviário Fernando Alexandre",
+   "cidade": "Ituiutaba",
+   "uf": "MG",
+   "lat": -18.97433,
+   "lng": -49.45516
+  },
+  {
+   "osm_id": "way/497274247",
+   "nome": "Estação Rodoviária de Janaúba",
+   "cidade": "Janaúba",
+   "uf": "MG",
+   "lat": -15.80839,
+   "lng": -43.30466
+  },
+  {
+   "osm_id": "node/7787467647",
+   "nome": "Rodoviária de João Pinheiro",
+   "cidade": "João Pinheiro",
+   "uf": "MG",
+   "lat": -17.74098,
+   "lng": -46.17572
+  },
+  {
+   "osm_id": "way/340964351",
+   "nome": "Rodoviária de Juiz de Fora (Miguel Mansur)",
+   "cidade": "Juiz de Fora",
+   "uf": "MG",
+   "lat": -21.73876,
+   "lng": -43.37493
+  },
+  {
+   "osm_id": "relation/8508942",
+   "nome": "Terminal Rodoviário Dr. Jairo Salgado Gama",
+   "cidade": "Leopoldina",
+   "uf": "MG",
+   "lat": -21.53225,
+   "lng": -42.63461
+  },
+  {
+   "osm_id": "way/247137495",
+   "nome": "Rodoviária de Manhuaçu",
+   "cidade": "Manhuaçu",
+   "uf": "MG",
+   "lat": -20.24861,
+   "lng": -42.02964
+  },
+  {
+   "osm_id": "way/396293746",
+   "nome": "Rodoviária de Monte Carmelo",
+   "cidade": "Monte Carmelo",
+   "uf": "MG",
+   "lat": -18.72045,
+   "lng": -47.50141
+  },
+  {
+   "osm_id": "way/160635754",
+   "nome": "Terminal Rodoviário de Montes Claros",
+   "cidade": "Montes Claros",
+   "uf": "MG",
+   "lat": -16.74278,
+   "lng": -43.8683
+  },
+  {
+   "osm_id": "way/632327833",
+   "nome": "Estação Rodoviária de Muriaé",
+   "cidade": "Muriaé",
+   "uf": "MG",
+   "lat": -21.1285,
+   "lng": -42.36996
+  },
+  {
+   "osm_id": "way/220524239",
+   "nome": "Rodoviária de Nova Serrana",
+   "cidade": "Nova Serrana",
+   "uf": "MG",
+   "lat": -19.87188,
+   "lng": -44.97926
+  },
+  {
+   "osm_id": "way/194416269",
+   "nome": "Terminal Rodoviário de Ouro Preto",
+   "cidade": "Ouro Preto",
+   "uf": "MG",
+   "lat": -20.38072,
+   "lng": -43.50768
+  },
+  {
+   "osm_id": "node/7182622131",
+   "nome": "Rodoviária de Paracatu",
+   "cidade": "Paracatu",
+   "uf": "MG",
+   "lat": -17.21732,
+   "lng": -46.88144
+  },
+  {
+   "osm_id": "way/197708242",
+   "nome": "Rodoviária de Patos de Minas",
+   "cidade": "Patos de Minas",
+   "uf": "MG",
+   "lat": -18.60428,
+   "lng": -46.52015
+  },
+  {
+   "osm_id": "way/154253304",
+   "nome": "Rodoviária de Patrocínio",
+   "cidade": "Patrocínio",
+   "uf": "MG",
+   "lat": -18.92813,
+   "lng": -47.0007
+  },
+  {
+   "osm_id": "way/888745660",
+   "nome": "Rodoviária de Pirapora",
+   "cidade": "Pirapora",
+   "uf": "MG",
+   "lat": -17.34785,
+   "lng": -44.94494
+  },
+  {
+   "osm_id": "node/1278853912",
+   "nome": "Rodoviária de Poços de Caldas",
+   "cidade": "Poços de Caldas",
+   "uf": "MG",
+   "lat": -21.77775,
+   "lng": -46.60382
+  },
+  {
+   "osm_id": "way/295232293",
+   "nome": "Rodoviária de Ponte Nova",
+   "cidade": "Ponte Nova",
+   "uf": "MG",
+   "lat": -20.41386,
+   "lng": -42.90346
+  },
+  {
+   "osm_id": "way/438481498",
+   "nome": "Terminal Rodoviário de Pouso Alegre",
+   "cidade": "Pouso Alegre",
+   "uf": "MG",
+   "lat": -22.2366,
+   "lng": -45.93568
+  },
+  {
+   "osm_id": "way/356630743",
+   "nome": "Rodoviária de Santos Dumont",
+   "cidade": "Santos Dumont",
+   "uf": "MG",
+   "lat": -21.4542,
+   "lng": -43.55294
+  },
+  {
+   "osm_id": "way/238260848",
+   "nome": "Terminal Rodoviário Sancho Ribas",
+   "cidade": "São Francisco",
+   "uf": "MG",
+   "lat": -15.95228,
+   "lng": -44.8589
+  },
+  {
+   "osm_id": "way/315627768",
+   "nome": "Terminal Rodoviário de São João del Rei",
+   "cidade": "São João del Rei",
+   "uf": "MG",
+   "lat": -21.12634,
+   "lng": -44.2469
+  },
+  {
+   "osm_id": "way/609816435",
+   "nome": "Rodoviária de São Sebastião do Paraíso",
+   "cidade": "São Sebastião do Paraíso",
+   "uf": "MG",
+   "lat": -20.91722,
+   "lng": -46.96448
+  },
+  {
+   "osm_id": "relation/7611858",
+   "nome": "Terminal Rodoviário Deputado Renato Azeredo",
+   "cidade": "Sete Lagoas",
+   "uf": "MG",
+   "lat": -19.46751,
+   "lng": -44.24435
+  },
+  {
+   "osm_id": "way/340612095",
+   "nome": "Terminal Rodoviário de Teófilo Otoni",
+   "cidade": "Teófilo Otoni",
+   "uf": "MG",
+   "lat": -17.86805,
+   "lng": -41.51258
+  },
+  {
+   "osm_id": "way/136139483",
+   "nome": "Rodoviária de Três Corações",
+   "cidade": "Três Corações",
+   "uf": "MG",
+   "lat": -21.70012,
+   "lng": -45.25972
+  },
+  {
+   "osm_id": "way/538356040",
+   "nome": "Terminal Rodoviário de Uberaba",
+   "cidade": "Uberaba",
+   "uf": "MG",
+   "lat": -19.76285,
+   "lng": -47.94543
+  },
+  {
+   "osm_id": "way/82151251",
+   "nome": "Terminal Rodoviário de Uberlândia (Presidente Castelo Branco)",
+   "cidade": "Uberlândia",
+   "uf": "MG",
+   "lat": -18.90529,
+   "lng": -48.28504
+  },
+  {
+   "osm_id": "node/961617953",
+   "nome": "Terminal Rodoviário de Unaí",
+   "cidade": "Unaí",
+   "uf": "MG",
+   "lat": -16.3605,
+   "lng": -46.90514
+  },
+  {
+   "osm_id": "node/1492090319",
+   "nome": "Rodoviária de Varginha",
+   "cidade": "Varginha",
+   "uf": "MG",
+   "lat": -21.56418,
+   "lng": -45.44744
+  },
+  {
+   "osm_id": "way/292447185",
+   "nome": "Terminal Rodoviário de Viçosa",
+   "cidade": "Viçosa",
+   "uf": "MG",
+   "lat": -20.75436,
+   "lng": -42.8775
+  },
+  {
+   "osm_id": "way/543994274",
+   "nome": "Rodoviária de Aquidauana",
+   "cidade": "Aquidauana",
+   "uf": "MS",
+   "lat": -20.4645,
+   "lng": -55.7877
+  },
+  {
+   "osm_id": "way/229250513",
+   "nome": "Terminal Rodoviário de Bonito",
+   "cidade": "Bonito",
+   "uf": "MS",
+   "lat": -21.12866,
+   "lng": -56.49286
+  },
+  {
+   "osm_id": "way/205860489",
+   "nome": "Terminal Rodoviário de Campo Grande",
+   "cidade": "Campo Grande",
+   "uf": "MS",
+   "lat": -20.51359,
+   "lng": -54.60144
+  },
+  {
+   "osm_id": "node/3780365381",
+   "nome": "Rodoviária de Corumbá",
+   "cidade": "Corumbá",
+   "uf": "MS",
+   "lat": -19.00982,
+   "lng": -57.64541
+  },
+  {
+   "osm_id": "way/484227111",
+   "nome": "Terminal Rodoviário Renato Lemes Soares",
+   "cidade": "Dourados",
+   "uf": "MS",
+   "lat": -22.22626,
+   "lng": -54.79055
+  },
+  {
+   "osm_id": "way/1340126605",
+   "nome": "Rodoviária de Maracaju",
+   "cidade": "Maracaju",
+   "uf": "MS",
+   "lat": -21.63545,
+   "lng": -55.15817
+  },
+  {
+   "osm_id": "way/313575286",
+   "nome": "Rodoviária Municipal de Naviraí",
+   "cidade": "Naviraí",
+   "uf": "MS",
+   "lat": -23.0675,
+   "lng": -54.19319
+  },
+  {
+   "osm_id": "way/229736117",
+   "nome": "Terminal Rodoviário Décio de Azevedo Mattos",
+   "cidade": "Nova Andradina",
+   "uf": "MS",
+   "lat": -22.24378,
+   "lng": -53.35265
+  },
+  {
+   "osm_id": "way/261156898",
+   "nome": "Rodoviária de Ponta Porã",
+   "cidade": "Ponta Porã",
+   "uf": "MS",
+   "lat": -22.56015,
+   "lng": -55.69677
+  },
+  {
+   "osm_id": "node/7787467629",
+   "nome": "Rodoviária de Sidrolândia",
+   "cidade": "Sidrolândia",
+   "uf": "MS",
+   "lat": -20.9351,
+   "lng": -54.96064
+  },
+  {
+   "osm_id": "way/714007488",
+   "nome": "Terminal Rodoviário de Três Lagoas",
+   "cidade": "Três Lagoas",
+   "uf": "MS",
+   "lat": -20.77487,
+   "lng": -51.69833
+  },
+  {
+   "osm_id": "way/630103269",
+   "nome": "Estação Rodoviária de Alta Floresta",
+   "cidade": "Alta Floresta",
+   "uf": "MT",
+   "lat": -9.89211,
+   "lng": -56.08677
+  },
+  {
+   "osm_id": "way/1528479934",
+   "nome": "Terminal Rodoviário Lido Pereira",
+   "cidade": "Barra do Garças",
+   "uf": "MT",
+   "lat": -15.87869,
+   "lng": -52.2951
+  },
+  {
+   "osm_id": "way/469820899",
+   "nome": "Rodoviária Interestadual de Cáceres",
+   "cidade": "Cáceres",
+   "uf": "MT",
+   "lat": -16.10505,
+   "lng": -57.68151
+  },
+  {
+   "osm_id": "way/456309554",
+   "nome": "Terminal Rodoviário Chico Moreira",
+   "cidade": "Chapada dos Guimarães",
+   "uf": "MT",
+   "lat": -15.46256,
+   "lng": -55.74819
+  },
+  {
+   "osm_id": "way/34177559",
+   "nome": "Terminal Rodoviário de Cuiabá",
+   "cidade": "Cuiabá",
+   "uf": "MT",
+   "lat": -15.5805,
+   "lng": -56.08986
+  },
+  {
+   "osm_id": "way/620926384",
+   "nome": "Terminal Rodoviário de Pontes e Lacerda",
+   "cidade": "Pontes e Lacerda",
+   "uf": "MT",
+   "lat": -15.24115,
+   "lng": -59.33124
+  },
+  {
+   "osm_id": "way/318325554",
+   "nome": "Terminal Rodoviário Inácio Castelli",
+   "cidade": "Primavera do Leste",
+   "uf": "MT",
+   "lat": -15.56628,
+   "lng": -54.3001
+  },
+  {
+   "osm_id": "way/154899691",
+   "nome": "Terminal Rodoviário Alberto Luz",
+   "cidade": "Rondonópolis",
+   "uf": "MT",
+   "lat": -16.45307,
+   "lng": -54.66096
+  },
+  {
+   "osm_id": "way/1157623640",
+   "nome": "Rodoviária de Sinop",
+   "cidade": "Sinop",
+   "uf": "MT",
+   "lat": -11.84867,
+   "lng": -55.49408
+  },
+  {
+   "osm_id": "way/1352076348",
+   "nome": "Terminal Rodoviário de Tangará da Serra",
+   "cidade": "Tangará da Serra",
+   "uf": "MT",
+   "lat": -14.62361,
+   "lng": -57.4904
+  },
+  {
+   "osm_id": "way/980658308",
+   "nome": "Terminal Rodoviário de Abaetetuba",
+   "cidade": "Abaetetuba",
+   "uf": "PA",
+   "lat": -1.72676,
+   "lng": -48.87844
+  },
+  {
+   "osm_id": "way/413785832",
+   "nome": "Terminal Rodoviário de Belém",
+   "cidade": "Belém",
+   "uf": "PA",
+   "lat": -1.449,
+   "lng": -48.4659
+  },
+  {
+   "osm_id": "node/5354758721",
+   "nome": "Terminal Rodoviário de Bragança",
+   "cidade": "Bragança",
+   "uf": "PA",
+   "lat": -1.05853,
+   "lng": -46.76744
+  },
+  {
+   "osm_id": "way/681281780",
+   "nome": "Terminal Rodoviário de Breu Branco",
+   "cidade": "Breu Branco",
+   "uf": "PA",
+   "lat": -3.77554,
+   "lng": -49.56875
+  },
+  {
+   "osm_id": "way/244457688",
+   "nome": "Terminal Rodoviário de Castanhal",
+   "cidade": "Castanhal",
+   "uf": "PA",
+   "lat": -1.29583,
+   "lng": -47.92207
+  },
+  {
+   "osm_id": "way/1392153305",
+   "nome": "Terminal Rodoviário Municipal de Itaituba",
+   "cidade": "Itaituba",
+   "uf": "PA",
+   "lat": -4.26488,
+   "lng": -55.99135
+  },
+  {
+   "osm_id": "way/903141954",
+   "nome": "Rodoviária de Marabá",
+   "cidade": "Marabá",
+   "uf": "PA",
+   "lat": -5.34889,
+   "lng": -49.10255
+  },
+  {
+   "osm_id": "way/661666579",
+   "nome": "Terminal Rodoviário de Novo Repartimento",
+   "cidade": "Novo Repartimento",
+   "uf": "PA",
+   "lat": -4.24556,
+   "lng": -49.94841
+  },
+  {
+   "osm_id": "way/171238277",
+   "nome": "Terminal Rodoviário Therezinha Scaramussa Bergamin",
+   "cidade": "Paragominas",
+   "uf": "PA",
+   "lat": -2.98999,
+   "lng": -47.37551
+  },
+  {
+   "osm_id": "way/141161256",
+   "nome": "Terminal Rodoviário de Parauapebas",
+   "cidade": "Parauapebas",
+   "uf": "PA",
+   "lat": -6.07647,
+   "lng": -49.88468
+  },
+  {
+   "osm_id": "node/6120323597",
+   "nome": "Rodoviária de Rurópolis",
+   "cidade": "Rurópolis",
+   "uf": "PA",
+   "lat": -4.09626,
+   "lng": -54.91186
+  },
+  {
+   "osm_id": "way/550861573",
+   "nome": "Rodoviária de Santarém",
+   "cidade": "Santarém",
+   "uf": "PA",
+   "lat": -2.4432,
+   "lng": -54.7307
+  },
+  {
+   "osm_id": "node/13348367945",
+   "nome": "Terminal Rodoviário de São Félix do Xingu",
+   "cidade": "São Félix do Xingu",
+   "uf": "PA",
+   "lat": -6.64284,
+   "lng": -51.96062
+  },
+  {
+   "osm_id": "node/8602736067",
+   "nome": "Terminal Rodoviário de São Miguel do Guamá",
+   "cidade": "São Miguel do Guamá",
+   "uf": "PA",
+   "lat": -1.62248,
+   "lng": -47.47901
+  },
+  {
+   "osm_id": "node/5228704525",
+   "nome": "Terminal Rodoviário de Tailândia",
+   "cidade": "Tailândia",
+   "uf": "PA",
+   "lat": -2.93892,
+   "lng": -48.95682
+  },
+  {
+   "osm_id": "way/505836761",
+   "nome": "Terminal Rodoviário de Tucuruí",
+   "cidade": "Tucuruí",
+   "uf": "PA",
+   "lat": -3.78118,
+   "lng": -49.67692
+  },
+  {
+   "osm_id": "way/1193566914",
+   "nome": "Terminal Rodoviário Argemiro de Figueiredo",
+   "cidade": "Campina Grande",
+   "uf": "PB",
+   "lat": -7.23878,
+   "lng": -35.87117
+  },
+  {
+   "osm_id": "way/292114964",
+   "nome": "Terminal Rodoviário de João Pessoa",
+   "cidade": "João Pessoa",
+   "uf": "PB",
+   "lat": -7.11828,
+   "lng": -34.89123
+  },
+  {
+   "osm_id": "node/773884329",
+   "nome": "Terminal Rodoviário Municipal de Sousa",
+   "cidade": "Sousa",
+   "uf": "PB",
+   "lat": -6.76555,
+   "lng": -38.22098
+  },
+  {
+   "osm_id": "way/1320171857",
+   "nome": "Terminal Rodoviário de Arcoverde",
+   "cidade": "Arcoverde",
+   "uf": "PE",
+   "lat": -8.41422,
+   "lng": -37.07268
+  },
+  {
+   "osm_id": "node/3372630975",
+   "nome": "Terminal Rodoviário de Belo Jardim",
+   "cidade": "Belo Jardim",
+   "uf": "PE",
+   "lat": -8.34336,
+   "lng": -36.418
+  },
+  {
+   "osm_id": "way/916074462",
+   "nome": "Terminal Rodoviário de Bezerros",
+   "cidade": "Bezerros",
+   "uf": "PE",
+   "lat": -8.23717,
+   "lng": -35.74481
+  },
+  {
+   "osm_id": "way/609836838",
+   "nome": "Terminal Rodoviário de Carpina",
+   "cidade": "Carpina",
+   "uf": "PE",
+   "lat": -7.84405,
+   "lng": -35.26001
+  },
+  {
+   "osm_id": "way/583823658",
+   "nome": "Terminal Rodoviário de Caruaru",
+   "cidade": "Caruaru",
+   "uf": "PE",
+   "lat": -8.29405,
+   "lng": -35.98803
+  },
+  {
+   "osm_id": "way/175235807",
+   "nome": "Rodoviária de Garanhuns",
+   "cidade": "Garanhuns",
+   "uf": "PE",
+   "lat": -8.88246,
+   "lng": -36.48685
+  },
+  {
+   "osm_id": "way/682557763",
+   "nome": "Terminal Rodoviário de Goiana",
+   "cidade": "Goiana",
+   "uf": "PE",
+   "lat": -7.55968,
+   "lng": -35.0105
+  },
+  {
+   "osm_id": "way/616104559",
+   "nome": "Terminal Rodoviário de Gravatá",
+   "cidade": "Gravatá",
+   "uf": "PE",
+   "lat": -8.19645,
+   "lng": -35.56898
+  },
+  {
+   "osm_id": "way/704224653",
+   "nome": "Terminal Rodoviário de Limoeiro",
+   "cidade": "Limoeiro",
+   "uf": "PE",
+   "lat": -7.87505,
+   "lng": -35.44684
+  },
+  {
+   "osm_id": "way/427055923",
+   "nome": "Terminal Rodoviário de Ouricuri",
+   "cidade": "Ouricuri",
+   "uf": "PE",
+   "lat": -7.88027,
+   "lng": -40.07788
+  },
+  {
+   "osm_id": "way/685491782",
+   "nome": "Terminal Rodoviário de Palmares",
+   "cidade": "Palmares",
+   "uf": "PE",
+   "lat": -8.6816,
+   "lng": -35.58478
+  },
+  {
+   "osm_id": "way/1447733602",
+   "nome": "Terminal Rodoviário de Pesqueira",
+   "cidade": "Pesqueira",
+   "uf": "PE",
+   "lat": -8.35525,
+   "lng": -36.69431
+  },
+  {
+   "osm_id": "way/544151626",
+   "nome": "Rodoviária de Petrolina",
+   "cidade": "Petrolina",
+   "uf": "PE",
+   "lat": -9.39205,
+   "lng": -40.50907
+  },
+  {
+   "osm_id": "way/612439857",
+   "nome": "Terminal Integrado de Passageiros (TIP)",
+   "cidade": "Recife",
+   "uf": "PE",
+   "lat": -8.06488,
+   "lng": -34.98135
+  },
+  {
+   "osm_id": "way/381451315",
+   "nome": "Rodoviária de Salgueiro",
+   "cidade": "Salgueiro",
+   "uf": "PE",
+   "lat": -8.07161,
+   "lng": -39.13503
+  },
+  {
+   "osm_id": "way/1267823021",
+   "nome": "Terminal Rodoviário de São Bento do Una",
+   "cidade": "São Bento do Una",
+   "uf": "PE",
+   "lat": -8.52346,
+   "lng": -36.44822
+  },
+  {
+   "osm_id": "node/7787467682",
+   "nome": "Terminal Rodoviário de Serra Talhada",
+   "cidade": "Serra Talhada",
+   "uf": "PE",
+   "lat": -7.98391,
+   "lng": -38.29232
+  },
+  {
+   "osm_id": "relation/12465888",
+   "nome": "Terminal Rodoviário de Timbaúba",
+   "cidade": "Timbaúba",
+   "uf": "PE",
+   "lat": -7.5156,
+   "lng": -35.31156
+  },
+  {
+   "osm_id": "way/858041278",
+   "nome": "Terminal Rodoviário de Vitória de Santo Antão",
+   "cidade": "Vitória de Santo Antão",
+   "uf": "PE",
+   "lat": -8.11433,
+   "lng": -35.29679
+  },
+  {
+   "osm_id": "way/444001219",
+   "nome": "Rodoviária de Campo Maior",
+   "cidade": "Campo Maior",
+   "uf": "PI",
+   "lat": -4.83001,
+   "lng": -42.1701
+  },
+  {
+   "osm_id": "way/451120485",
+   "nome": "Terminal Rodoviário de Floriano",
+   "cidade": "Floriano",
+   "uf": "PI",
+   "lat": -6.78675,
+   "lng": -42.99216
+  },
+  {
+   "osm_id": "way/130666536",
+   "nome": "Terminal Rodoviário de Parnaíba",
+   "cidade": "Parnaíba",
+   "uf": "PI",
+   "lat": -2.92828,
+   "lng": -41.75319
+  },
+  {
+   "osm_id": "way/316681223",
+   "nome": "Terminal Rodoviário Zuza Baldoíno",
+   "cidade": "Picos",
+   "uf": "PI",
+   "lat": -7.07784,
+   "lng": -41.4617
+  },
+  {
+   "osm_id": "way/504298600",
+   "nome": "Terminal Rodoviário de Piripiri",
+   "cidade": "Piripiri",
+   "uf": "PI",
+   "lat": -4.27278,
+   "lng": -41.77103
+  },
+  {
+   "osm_id": "way/46677001",
+   "nome": "Terminal Rodoviário Governador Lucídio Portela",
+   "cidade": "Teresina",
+   "uf": "PI",
+   "lat": -5.11926,
+   "lng": -42.78463
+  },
+  {
+   "osm_id": "way/375707367",
+   "nome": "Terminal Rodoviário de Apucarana",
+   "cidade": "Apucarana",
+   "uf": "PR",
+   "lat": -23.54775,
+   "lng": -51.44898
+  },
+  {
+   "osm_id": "way/539638639",
+   "nome": "Terminal Rodoviário de Arapongas",
+   "cidade": "Arapongas",
+   "uf": "PR",
+   "lat": -23.40717,
+   "lng": -51.42881
+  },
+  {
+   "osm_id": "way/523461101",
+   "nome": "Terminal Rodoviário Gregório Wladeck",
+   "cidade": "Cambé",
+   "uf": "PR",
+   "lat": -23.2905,
+   "lng": -51.27867
+  },
+  {
+   "osm_id": "node/7787476491",
+   "nome": "Rodoviária de Campo Largo",
+   "cidade": "Campo Largo",
+   "uf": "PR",
+   "lat": -25.45435,
+   "lng": -49.52815
+  },
+  {
+   "osm_id": "way/181447274",
+   "nome": "Rodoviária de Campo Mourão",
+   "cidade": "Campo Mourão",
+   "uf": "PR",
+   "lat": -24.04377,
+   "lng": -52.39587
+  },
+  {
+   "osm_id": "way/257571124",
+   "nome": "Terminal Rodoviário de Cascavel",
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "lat": -24.95702,
+   "lng": -53.47981
+  },
+  {
+   "osm_id": "way/399990513",
+   "nome": "Terminal Rodoviário de Castro",
+   "cidade": "Castro",
+   "uf": "PR",
+   "lat": -24.79516,
+   "lng": -50.01017
+  },
+  {
+   "osm_id": "way/617834502",
+   "nome": "Terminal Rodoviário de Cornélio Procópio",
+   "cidade": "Cornélio Procópio",
+   "uf": "PR",
+   "lat": -23.17345,
+   "lng": -50.62807
+  },
+  {
+   "osm_id": "way/24753349",
+   "nome": "Rodoferroviária de Curitiba",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "lat": -25.4367,
+   "lng": -49.2572
+  },
+  {
+   "osm_id": "way/129139458",
+   "nome": "Rodoviária Internacional de Foz do Iguaçu",
+   "cidade": "Foz do Iguaçu",
+   "uf": "PR",
+   "lat": -25.52062,
+   "lng": -54.5635
+  },
+  {
+   "osm_id": "node/5324643323",
+   "nome": "Rodoviária de Guarapuava",
+   "cidade": "Guarapuava",
+   "uf": "PR",
+   "lat": -25.37827,
+   "lng": -51.47758
+  },
+  {
+   "osm_id": "node/4510279698",
+   "nome": "Terminal Rodoviário de Ibiporã",
+   "cidade": "Ibiporã",
+   "uf": "PR",
+   "lat": -23.26818,
+   "lng": -51.04377
+  },
+  {
+   "osm_id": "way/499200493",
+   "nome": "Rodoviária José de Andrade Leite",
+   "cidade": "Irati",
+   "uf": "PR",
+   "lat": -25.46595,
+   "lng": -50.63844
+  },
+  {
+   "osm_id": "way/745059868",
+   "nome": "Terminal Rodoviário José Ribas",
+   "cidade": "Lapa",
+   "uf": "PR",
+   "lat": -25.76737,
+   "lng": -49.7196
+  },
+  {
+   "osm_id": "way/1337770856",
+   "nome": "Terminal Rodoviário de Londrina",
+   "cidade": "Londrina",
+   "uf": "PR",
+   "lat": -23.3094,
+   "lng": -51.15007
+  },
+  {
+   "osm_id": "way/621867172",
+   "nome": "Rodoviária de Marechal Cândido Rondon",
+   "cidade": "Marechal Cândido Rondon",
+   "uf": "PR",
+   "lat": -24.5662,
+   "lng": -54.05826
+  },
+  {
+   "osm_id": "way/189237497",
+   "nome": "Terminal Rodoviário Vereador Jamil Josepetti",
+   "cidade": "Maringá",
+   "uf": "PR",
+   "lat": -23.42607,
+   "lng": -51.90996
+  },
+  {
+   "osm_id": "way/616208408",
+   "nome": "Terminal Rodoviário de Medianeira",
+   "cidade": "Medianeira",
+   "uf": "PR",
+   "lat": -25.29465,
+   "lng": -54.09655
+  },
+  {
+   "osm_id": "node/5096595713",
+   "nome": "Rodoviária de Palmas",
+   "cidade": "Palmas",
+   "uf": "PR",
+   "lat": -26.49138,
+   "lng": -51.98992
+  },
+  {
+   "osm_id": "way/328372478",
+   "nome": "Terminal Rodoviário Municipal de Paranaguá",
+   "cidade": "Paranaguá",
+   "uf": "PR",
+   "lat": -25.52346,
+   "lng": -48.50791
+  },
+  {
+   "osm_id": "way/590630337",
+   "nome": "Terminal Rodoviário de Paranavaí",
+   "cidade": "Paranavaí",
+   "uf": "PR",
+   "lat": -23.09066,
+   "lng": -52.46387
+  },
+  {
+   "osm_id": "way/157632428",
+   "nome": "Terminal Rodoviário José Cattani",
+   "cidade": "Pato Branco",
+   "uf": "PR",
+   "lat": -26.22207,
+   "lng": -52.68076
+  },
+  {
+   "osm_id": "way/71335265",
+   "nome": "Terminal Rodoviário de Ponta Grossa",
+   "cidade": "Ponta Grossa",
+   "uf": "PR",
+   "lat": -25.09521,
+   "lng": -50.16951
+  },
+  {
+   "osm_id": "node/2121219939",
+   "nome": "Rodoviária de Prudentópolis",
+   "cidade": "Prudentópolis",
+   "uf": "PR",
+   "lat": -25.21167,
+   "lng": -50.97518
+  },
+  {
+   "osm_id": "way/124533547",
+   "nome": "Terminal Rodoviário de Rolândia",
+   "cidade": "Rolândia",
+   "uf": "PR",
+   "lat": -23.31002,
+   "lng": -51.36856
+  },
+  {
+   "osm_id": "way/252691949",
+   "nome": "Terminal Rodoviário de Santo Antônio da Platina",
+   "cidade": "Santo Antônio da Platina",
+   "uf": "PR",
+   "lat": -23.28921,
+   "lng": -50.06108
+  },
+  {
+   "osm_id": "way/88106349",
+   "nome": "Rodoviária de São Mateus do Sul",
+   "cidade": "São Mateus do Sul",
+   "uf": "PR",
+   "lat": -25.86742,
+   "lng": -50.38349
+  },
+  {
+   "osm_id": "way/385277887",
+   "nome": "Terminal Rodoviário de Telêmaco Borba",
+   "cidade": "Telêmaco Borba",
+   "uf": "PR",
+   "lat": -24.32982,
+   "lng": -50.62656
+  },
+  {
+   "osm_id": "way/98830209",
+   "nome": "Rodoviária de Toledo",
+   "cidade": "Toledo",
+   "uf": "PR",
+   "lat": -24.72126,
+   "lng": -53.73786
+  },
+  {
+   "osm_id": "way/555989907",
+   "nome": "Terminal Rodoviário de União da Vitória",
+   "cidade": "União da Vitória",
+   "uf": "PR",
+   "lat": -26.23576,
+   "lng": -51.08715
+  },
+  {
+   "osm_id": "relation/3742905",
+   "nome": "Terminal Rodoviário Vereador Nilton Barbosa",
+   "cidade": "Angra dos Reis",
+   "uf": "RJ",
+   "lat": -23.00282,
+   "lng": -44.30398
+  },
+  {
+   "osm_id": "way/256722139",
+   "nome": "Terminal Rodoviário de Araruama",
+   "cidade": "Araruama",
+   "uf": "RJ",
+   "lat": -22.87329,
+   "lng": -42.33586
+  },
+  {
+   "osm_id": "node/4621854095",
+   "nome": "Terminal Rodoviário de Búzios",
+   "cidade": "Armação dos Búzios",
+   "uf": "RJ",
+   "lat": -22.75938,
+   "lng": -41.88803
+  },
+  {
+   "osm_id": "way/311371730",
+   "nome": "Terminal Rodoviário Fernando Barros Pessoa",
+   "cidade": "Arraial do Cabo",
+   "uf": "RJ",
+   "lat": -22.96736,
+   "lng": -42.02379
+  },
+  {
+   "osm_id": "way/277857111",
+   "nome": "Rodoviária de Barra do Piraí",
+   "cidade": "Barra do Piraí",
+   "uf": "RJ",
+   "lat": -22.47081,
+   "lng": -43.82463
+  },
+  {
+   "osm_id": "way/456099087",
+   "nome": "Terminal Rodoviário de Barra Mansa",
+   "cidade": "Barra Mansa",
+   "uf": "RJ",
+   "lat": -22.54594,
+   "lng": -44.16875
+  },
+  {
+   "osm_id": "way/276752381",
+   "nome": "Terminal Rodoviário Aléxis Novellino",
+   "cidade": "Cabo Frio",
+   "uf": "RJ",
+   "lat": -22.88201,
+   "lng": -42.0298
+  },
+  {
+   "osm_id": "node/920775835",
+   "nome": "Rodoviária de Cachoeiras de Macacu",
+   "cidade": "Cachoeiras de Macacu",
+   "uf": "RJ",
+   "lat": -22.46583,
+   "lng": -42.65437
+  },
+  {
+   "osm_id": "way/611899831",
+   "nome": "Terminal Rodoviário Roberto Silveira (Campos)",
+   "cidade": "Campos dos Goytacazes",
+   "uf": "RJ",
+   "lat": -21.76126,
+   "lng": -41.32737
+  },
+  {
+   "osm_id": "node/2321385878",
+   "nome": "Terminal Rodoviário de Casimiro de Abreu",
+   "cidade": "Casimiro de Abreu",
+   "uf": "RJ",
+   "lat": -22.47718,
+   "lng": -42.20201
+  },
+  {
+   "osm_id": "relation/16412106",
+   "nome": "Terminal Rodoviário de Duque de Caxias",
+   "cidade": "Duque de Caxias",
+   "uf": "RJ",
+   "lat": -22.7915,
+   "lng": -43.31098
+  },
+  {
+   "osm_id": "node/3586356159",
+   "nome": "Terminal Rodoviário de Venda das Pedras",
+   "cidade": "Itaboraí",
+   "uf": "RJ",
+   "lat": -22.73736,
+   "lng": -42.83597
+  },
+  {
+   "osm_id": "way/152724704",
+   "nome": "Rodoviária de Itaguaí",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "lat": -22.87029,
+   "lng": -43.76902
+  },
+  {
+   "osm_id": "way/132500361",
+   "nome": "Terminal Rodoviário Álvaro Brum de Azevedo",
+   "cidade": "Macaé",
+   "uf": "RJ",
+   "lat": -22.3785,
+   "lng": -41.77966
+  },
+  {
+   "osm_id": "node/3851408189",
+   "nome": "Terminal Rodoviário de Magé",
+   "cidade": "Magé",
+   "uf": "RJ",
+   "lat": -22.6536,
+   "lng": -43.03975
+  },
+  {
+   "osm_id": "way/1248078651",
+   "nome": "Rodoviária de Maricá",
+   "cidade": "Maricá",
+   "uf": "RJ",
+   "lat": -22.91648,
+   "lng": -42.81537
+  },
+  {
+   "osm_id": "way/1232540016",
+   "nome": "Rodoviária Roberto Silveira",
+   "cidade": "Niterói",
+   "uf": "RJ",
+   "lat": -22.88527,
+   "lng": -43.12177
+  },
+  {
+   "osm_id": "way/517753696",
+   "nome": "Rodoviária Norte de Nova Friburgo",
+   "cidade": "Nova Friburgo",
+   "uf": "RJ",
+   "lat": -22.26098,
+   "lng": -42.53144
+  },
+  {
+   "osm_id": "node/920776245",
+   "nome": "Rodoviária Sul de Nova Friburgo",
+   "cidade": "Nova Friburgo",
+   "uf": "RJ",
+   "lat": -22.30824,
+   "lng": -42.52193
+  },
+  {
+   "osm_id": "way/451926078",
+   "nome": "Rodoviária de Nova Iguaçu",
+   "cidade": "Nova Iguaçu",
+   "uf": "RJ",
+   "lat": -22.7573,
+   "lng": -43.45612
+  },
+  {
+   "osm_id": "way/696241581",
+   "nome": "Rodoviária de Paraíba do Sul",
+   "cidade": "Paraíba do Sul",
+   "uf": "RJ",
+   "lat": -22.14834,
+   "lng": -43.28514
+  },
+  {
+   "osm_id": "relation/3899664",
+   "nome": "Terminal Rodoviário de Paraty",
+   "cidade": "Paraty",
+   "uf": "RJ",
+   "lat": -23.2213,
+   "lng": -44.71912
+  },
+  {
+   "osm_id": "way/256719153",
+   "nome": "Rodoviária Governador Leonel Brizola",
+   "cidade": "Petrópolis",
+   "uf": "RJ",
+   "lat": -22.51629,
+   "lng": -43.22903
+  },
+  {
+   "osm_id": "node/4330814990",
+   "nome": "Terminal Rodoviário de Resende",
+   "cidade": "Resende",
+   "uf": "RJ",
+   "lat": -22.4679,
+   "lng": -44.44854
+  },
+  {
+   "osm_id": "way/1565659098",
+   "nome": "Rodoviária de Rio Bonito",
+   "cidade": "Rio Bonito",
+   "uf": "RJ",
+   "lat": -22.70982,
+   "lng": -42.62675
+  },
+  {
+   "osm_id": "way/173411869",
+   "nome": "Rodoviária do Rio (Novo Rio)",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "lat": -22.8994,
+   "lng": -43.2089
+  },
+  {
+   "osm_id": "way/302013654",
+   "nome": "Rodoviária de São Pedro da Aldeia",
+   "cidade": "São Pedro da Aldeia",
+   "uf": "RJ",
+   "lat": -22.83306,
+   "lng": -42.10456
+  },
+  {
+   "osm_id": "way/261074410",
+   "nome": "Terminal Rodoviário de Saquarema",
+   "cidade": "Saquarema",
+   "uf": "RJ",
+   "lat": -22.92984,
+   "lng": -42.48842
+  },
+  {
+   "osm_id": "way/554250216",
+   "nome": "Terminal Rodoviário José de Carvalho Janotti",
+   "cidade": "Teresópolis",
+   "uf": "RJ",
+   "lat": -22.41649,
+   "lng": -42.97039
+  },
+  {
+   "osm_id": "relation/7818005",
+   "nome": "Rodoviária de Três Rios",
+   "cidade": "Três Rios",
+   "uf": "RJ",
+   "lat": -22.11592,
+   "lng": -43.19835
+  },
+  {
+   "osm_id": "relation/8048050",
+   "nome": "Rodoviária Princesa da Serra",
+   "cidade": "Valença",
+   "uf": "RJ",
+   "lat": -22.24733,
+   "lng": -43.70745
+  },
+  {
+   "osm_id": "way/445927884",
+   "nome": "Terminal Rodoviário de Volta Redonda (Prefeito Francisco Torres)",
+   "cidade": "Volta Redonda",
+   "uf": "RJ",
+   "lat": -22.51387,
+   "lng": -44.09871
+  },
+  {
+   "osm_id": "node/2032387771",
+   "nome": "Terminal Rodoviário de Caicó",
+   "cidade": "Caicó",
+   "uf": "RN",
+   "lat": -6.45952,
+   "lng": -37.09832
+  },
+  {
+   "osm_id": "way/537974508",
+   "nome": "Terminal Rodoviário de Currais Novos",
+   "cidade": "Currais Novos",
+   "uf": "RN",
+   "lat": -6.26026,
+   "lng": -36.51947
+  },
+  {
+   "osm_id": "node/3697172619",
+   "nome": "Terminal Rodoviário de Mossoró",
+   "cidade": "Mossoró",
+   "uf": "RN",
+   "lat": -5.18516,
+   "lng": -37.37381
+  },
+  {
+   "osm_id": "way/93211310",
+   "nome": "Complexo Rodoviário Severino Tomaz da Silveira",
+   "cidade": "Natal",
+   "uf": "RN",
+   "lat": -5.8194,
+   "lng": -35.2348
+  },
+  {
+   "osm_id": "way/1120471756",
+   "nome": "Rodoviária de Ariquemes",
+   "cidade": "Ariquemes",
+   "uf": "RO",
+   "lat": -9.9212,
+   "lng": -63.0328
+  },
+  {
+   "osm_id": "way/700596876",
+   "nome": "Terminal Rodoviário de Cacoal",
+   "cidade": "Cacoal",
+   "uf": "RO",
+   "lat": -11.42216,
+   "lng": -61.45694
+  },
+  {
+   "osm_id": "node/9968470717",
+   "nome": "Rodoviária de Guajará-Mirim",
+   "cidade": "Guajará-Mirim",
+   "uf": "RO",
+   "lat": -10.77609,
+   "lng": -65.32959
+  },
+  {
+   "osm_id": "way/933008042",
+   "nome": "Rodoviária Municipal de Ji-Paraná",
+   "cidade": "Ji-Paraná",
+   "uf": "RO",
+   "lat": -10.87753,
+   "lng": -61.95591
+  },
+  {
+   "osm_id": "way/592393644",
+   "nome": "Terminal Rodoviário Destemidos Pioneiros de Porto Velho",
+   "cidade": "Porto Velho",
+   "uf": "RO",
+   "lat": -8.7582,
+   "lng": -63.8853
+  },
+  {
+   "osm_id": "way/973593341",
+   "nome": "Rodoviária de Rolim de Moura",
+   "cidade": "Rolim de Moura",
+   "uf": "RO",
+   "lat": -11.72774,
+   "lng": -61.77885
+  },
+  {
+   "osm_id": "way/160501926",
+   "nome": "Terminal Rodoviário de Vilhena",
+   "cidade": "Vilhena",
+   "uf": "RO",
+   "lat": -12.74211,
+   "lng": -60.12446
+  },
+  {
+   "osm_id": "way/549991771",
+   "nome": "Rodoviária Internacional de Boa Vista José Amador de Oliveira",
+   "cidade": "Boa Vista",
+   "uf": "RR",
+   "lat": 2.8045,
+   "lng": -60.6887
+  },
+  {
+   "osm_id": "way/286483632",
+   "nome": "Estação Rodoviária de Alegrete",
+   "cidade": "Alegrete",
+   "uf": "RS",
+   "lat": -29.77901,
+   "lng": -55.78924
+  },
+  {
+   "osm_id": "way/556599675",
+   "nome": "Estação Rodoviária de Bagé",
+   "cidade": "Bagé",
+   "uf": "RS",
+   "lat": -31.3207,
+   "lng": -54.09423
+  },
+  {
+   "osm_id": "node/5888609437",
+   "nome": "Rodoviária de Bento Gonçalves",
+   "cidade": "Bento Gonçalves",
+   "uf": "RS",
+   "lat": -29.16144,
+   "lng": -51.52169
+  },
+  {
+   "osm_id": "way/437578823",
+   "nome": "Estação Rodoviária de Cachoeira do Sul",
+   "cidade": "Cachoeira do Sul",
+   "uf": "RS",
+   "lat": -30.03612,
+   "lng": -52.91328
+  },
+  {
+   "osm_id": "way/584994589",
+   "nome": "Estação Rodoviária de Camaquã",
+   "cidade": "Camaquã",
+   "uf": "RS",
+   "lat": -30.8553,
+   "lng": -51.80973
+  },
+  {
+   "osm_id": "way/496810372",
+   "nome": "Estação Rodoviária de Campo Bom",
+   "cidade": "Campo Bom",
+   "uf": "RS",
+   "lat": -29.68218,
+   "lng": -51.04639
+  },
+  {
+   "osm_id": "way/306321450",
+   "nome": "Rodoviária de Canela",
+   "cidade": "Canela",
+   "uf": "RS",
+   "lat": -29.36532,
+   "lng": -50.81398
+  },
+  {
+   "osm_id": "way/307894499",
+   "nome": "Estação Rodoviária de Canguçu",
+   "cidade": "Canguçu",
+   "uf": "RS",
+   "lat": -31.39846,
+   "lng": -52.67881
+  },
+  {
+   "osm_id": "way/584998228",
+   "nome": "Estação Rodoviária de Capão da Canoa",
+   "cidade": "Capão da Canoa",
+   "uf": "RS",
+   "lat": -29.75617,
+   "lng": -50.01947
+  },
+  {
+   "osm_id": "way/182921989",
+   "nome": "Estação Rodoviária de Caxias do Sul",
+   "cidade": "Caxias do Sul",
+   "uf": "RS",
+   "lat": -29.16336,
+   "lng": -51.17272
+  },
+  {
+   "osm_id": "way/654578113",
+   "nome": "Estação Rodoviária de Cruz Alta",
+   "cidade": "Cruz Alta",
+   "uf": "RS",
+   "lat": -28.64649,
+   "lng": -53.59012
+  },
+  {
+   "osm_id": "way/297751528",
+   "nome": "Rodoviária de Erechim",
+   "cidade": "Erechim",
+   "uf": "RS",
+   "lat": -27.64687,
+   "lng": -52.26521
+  },
+  {
+   "osm_id": "way/37119999",
+   "nome": "Estação Rodoviária de Farroupilha",
+   "cidade": "Farroupilha",
+   "uf": "RS",
+   "lat": -29.23436,
+   "lng": -51.33354
+  },
+  {
+   "osm_id": "way/311194072",
+   "nome": "Rodoviária de Gramado",
+   "cidade": "Gramado",
+   "uf": "RS",
+   "lat": -29.38365,
+   "lng": -50.87205
+  },
+  {
+   "osm_id": "node/1655891099",
+   "nome": "Rodoviária de Gravataí",
+   "cidade": "Gravataí",
+   "uf": "RS",
+   "lat": -29.94348,
+   "lng": -50.99307
+  },
+  {
+   "osm_id": "way/591919158",
+   "nome": "Estação Rodoviária de Ijuí",
+   "cidade": "Ijuí",
+   "uf": "RS",
+   "lat": -28.37771,
+   "lng": -53.89536
+  },
+  {
+   "osm_id": "way/236498150",
+   "nome": "Rodoviária de Lajeado",
+   "cidade": "Lajeado",
+   "uf": "RS",
+   "lat": -29.45276,
+   "lng": -51.97853
+  },
+  {
+   "osm_id": "way/558627309",
+   "nome": "Estação Rodoviária de Marau",
+   "cidade": "Marau",
+   "uf": "RS",
+   "lat": -28.44581,
+   "lng": -52.19905
+  },
+  {
+   "osm_id": "way/88683800",
+   "nome": "Estação Rodoviária de Montenegro",
+   "cidade": "Montenegro",
+   "uf": "RS",
+   "lat": -29.67851,
+   "lng": -51.46602
+  },
+  {
+   "osm_id": "node/1069994341",
+   "nome": "Estação Rodoviária Normélio Stabel",
+   "cidade": "Novo Hamburgo",
+   "uf": "RS",
+   "lat": -29.70102,
+   "lng": -51.13595
+  },
+  {
+   "osm_id": "way/257834547",
+   "nome": "Estação Rodoviária de Osório",
+   "cidade": "Osório",
+   "uf": "RS",
+   "lat": -29.88887,
+   "lng": -50.27438
+  },
+  {
+   "osm_id": "way/154027466",
+   "nome": "Estação Rodoviária de Parobé",
+   "cidade": "Parobé",
+   "uf": "RS",
+   "lat": -29.63775,
+   "lng": -50.83675
+  },
+  {
+   "osm_id": "way/144460469",
+   "nome": "Estação Rodoviária de Passo Fundo",
+   "cidade": "Passo Fundo",
+   "uf": "RS",
+   "lat": -28.25512,
+   "lng": -52.39492
+  },
+  {
+   "osm_id": "relation/9520427",
+   "nome": "Terminal Rodoviário de Pelotas",
+   "cidade": "Pelotas",
+   "uf": "RS",
+   "lat": -31.75582,
+   "lng": -52.35934
+  },
+  {
+   "osm_id": "way/236479491",
+   "nome": "Estação Rodoviária de Porto Alegre",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "lat": -30.02279,
+   "lng": -51.2191
+  },
+  {
+   "osm_id": "way/560219918",
+   "nome": "Rodoviária de Rio Grande",
+   "cidade": "Rio Grande",
+   "uf": "RS",
+   "lat": -32.0628,
+   "lng": -52.15065
+  },
+  {
+   "osm_id": "way/159439792",
+   "nome": "Rodoviária de Santa Cruz do Sul",
+   "cidade": "Santa Cruz do Sul",
+   "uf": "RS",
+   "lat": -29.71902,
+   "lng": -52.44512
+  },
+  {
+   "osm_id": "way/416259828",
+   "nome": "Terminal Rodoviário de Santa Maria",
+   "cidade": "Santa Maria",
+   "uf": "RS",
+   "lat": -29.7013,
+   "lng": -53.79624
+  },
+  {
+   "osm_id": "way/495569422",
+   "nome": "Estação Rodoviária de Santa Rosa",
+   "cidade": "Santa Rosa",
+   "uf": "RS",
+   "lat": -27.86403,
+   "lng": -54.47681
+  },
+  {
+   "osm_id": "way/495506576",
+   "nome": "Estação Rodoviária de Santiago",
+   "cidade": "Santiago",
+   "uf": "RS",
+   "lat": -29.18889,
+   "lng": -54.86007
+  },
+  {
+   "osm_id": "way/495506568",
+   "nome": "Estação Rodoviária de São Borja",
+   "cidade": "São Borja",
+   "uf": "RS",
+   "lat": -28.67347,
+   "lng": -56.00153
+  },
+  {
+   "osm_id": "relation/7510473",
+   "nome": "Estação Rodoviária de São Gabriel",
+   "cidade": "São Gabriel",
+   "uf": "RS",
+   "lat": -30.34336,
+   "lng": -54.3255
+  },
+  {
+   "osm_id": "way/37011006",
+   "nome": "Estação Rodoviária de São Leopoldo",
+   "cidade": "São Leopoldo",
+   "uf": "RS",
+   "lat": -29.76036,
+   "lng": -51.1493
+  },
+  {
+   "osm_id": "way/496810363",
+   "nome": "Estação Rodoviária de Sapiranga",
+   "cidade": "Sapiranga",
+   "uf": "RS",
+   "lat": -29.64274,
+   "lng": -51.00353
+  },
+  {
+   "osm_id": "node/3328276188",
+   "nome": "Estação Rodoviária de Torres",
+   "cidade": "Torres",
+   "uf": "RS",
+   "lat": -29.32798,
+   "lng": -49.75957
+  },
+  {
+   "osm_id": "node/6401632643",
+   "nome": "Estação Rodoviária de Tramandaí",
+   "cidade": "Tramandaí",
+   "uf": "RS",
+   "lat": -29.98725,
+   "lng": -50.14117
+  },
+  {
+   "osm_id": "way/167539663",
+   "nome": "Estação Rodoviária de Uruguaiana",
+   "cidade": "Uruguaiana",
+   "uf": "RS",
+   "lat": -29.7591,
+   "lng": -57.08071
+  },
+  {
+   "osm_id": "way/693774928",
+   "nome": "Terminal Rodoviário de Vacaria",
+   "cidade": "Vacaria",
+   "uf": "RS",
+   "lat": -28.51424,
+   "lng": -50.94847
+  },
+  {
+   "osm_id": "way/473839301",
+   "nome": "Rodoviária de Venâncio Aires",
+   "cidade": "Venâncio Aires",
+   "uf": "RS",
+   "lat": -29.61172,
+   "lng": -52.18498
+  },
+  {
+   "osm_id": "way/562929631",
+   "nome": "Rodoviária de Araranguá",
+   "cidade": "Araranguá",
+   "uf": "SC",
+   "lat": -28.93314,
+   "lng": -49.48688
+  },
+  {
+   "osm_id": "way/913059572",
+   "nome": "Rodoviária de Balneário Camboriú",
+   "cidade": "Balneário Camboriú",
+   "uf": "SC",
+   "lat": -26.99448,
+   "lng": -48.64746
+  },
+  {
+   "osm_id": "way/99012920",
+   "nome": "Terminal Rodoviário de Blumenau",
+   "cidade": "Blumenau",
+   "uf": "SC",
+   "lat": -26.89524,
+   "lng": -49.07176
+  },
+  {
+   "osm_id": "way/459884947",
+   "nome": "Terminal Rodoviário de Brusque",
+   "cidade": "Brusque",
+   "uf": "SC",
+   "lat": -27.09865,
+   "lng": -48.90976
+  },
+  {
+   "osm_id": "way/556024639",
+   "nome": "Terminal Rodoviário de Canoinhas",
+   "cidade": "Canoinhas",
+   "uf": "SC",
+   "lat": -26.18389,
+   "lng": -50.38589
+  },
+  {
+   "osm_id": "way/169375851",
+   "nome": "Terminal Rodoviário Raul Bartolomey",
+   "cidade": "Chapecó",
+   "uf": "SC",
+   "lat": -27.088,
+   "lng": -52.61366
+  },
+  {
+   "osm_id": "way/239445382",
+   "nome": "Terminal Rodoviário Prefeito Neudy Primo Massolini",
+   "cidade": "Concórdia",
+   "uf": "SC",
+   "lat": -27.22762,
+   "lng": -52.01856
+  },
+  {
+   "osm_id": "way/165853260",
+   "nome": "Rodoviária de Criciúma",
+   "cidade": "Criciúma",
+   "uf": "SC",
+   "lat": -28.68037,
+   "lng": -49.37453
+  },
+  {
+   "osm_id": "way/35165963",
+   "nome": "Terminal Rodoviário Rita Maria",
+   "cidade": "Florianópolis",
+   "uf": "SC",
+   "lat": -27.59716,
+   "lng": -48.55802
+  },
+  {
+   "osm_id": "node/2535978955",
+   "nome": "Rodoferroviária de Guaramirim",
+   "cidade": "Guaramirim",
+   "uf": "SC",
+   "lat": -26.47249,
+   "lng": -48.9918
+  },
+  {
+   "osm_id": "way/455560063",
+   "nome": "Terminal Rodoviário de Içara",
+   "cidade": "Içara",
+   "uf": "SC",
+   "lat": -28.7126,
+   "lng": -49.30315
+  },
+  {
+   "osm_id": "way/465537302",
+   "nome": "Rodoviária de Imbituba",
+   "cidade": "Imbituba",
+   "uf": "SC",
+   "lat": -28.23742,
+   "lng": -48.67273
+  },
+  {
+   "osm_id": "way/421637976",
+   "nome": "Rodoviária de Indaial",
+   "cidade": "Indaial",
+   "uf": "SC",
+   "lat": -26.89199,
+   "lng": -49.24043
+  },
+  {
+   "osm_id": "way/196969046",
+   "nome": "Terminal Rodoviário Internacional de Itajaí",
+   "cidade": "Itajaí",
+   "uf": "SC",
+   "lat": -26.91441,
+   "lng": -48.69439
+  },
+  {
+   "osm_id": "way/389581170",
+   "nome": "Terminal Rodoviário de Itapema",
+   "cidade": "Itapema",
+   "uf": "SC",
+   "lat": -27.10502,
+   "lng": -48.6173
+  },
+  {
+   "osm_id": "way/256371778",
+   "nome": "Rodoviária de Jaraguá do Sul",
+   "cidade": "Jaraguá do Sul",
+   "uf": "SC",
+   "lat": -26.48534,
+   "lng": -49.06998
+  },
+  {
+   "osm_id": "way/157338282",
+   "nome": "Estação Rodoviária Harold Nielson",
+   "cidade": "Joinville",
+   "uf": "SC",
+   "lat": -26.31501,
+   "lng": -48.85739
+  },
+  {
+   "osm_id": "way/356588291",
+   "nome": "Terminal Rodoviário Dom Honorato Piazera",
+   "cidade": "Lages",
+   "uf": "SC",
+   "lat": -27.82085,
+   "lng": -50.31522
+  },
+  {
+   "osm_id": "way/555322278",
+   "nome": "Terminal Rodoviário de Laguna",
+   "cidade": "Laguna",
+   "uf": "SC",
+   "lat": -28.47878,
+   "lng": -48.78469
+  },
+  {
+   "osm_id": "way/418528626",
+   "nome": "Rodoviária de Mafra",
+   "cidade": "Mafra",
+   "uf": "SC",
+   "lat": -26.11351,
+   "lng": -49.80034
+  },
+  {
+   "osm_id": "way/627364571",
+   "nome": "Rodoviária de Navegantes",
+   "cidade": "Navegantes",
+   "uf": "SC",
+   "lat": -26.90102,
+   "lng": -48.65055
+  },
+  {
+   "osm_id": "way/706075850",
+   "nome": "Terminal Rodoviário de Rio do Sul",
+   "cidade": "Rio do Sul",
+   "uf": "SC",
+   "lat": -27.20217,
+   "lng": -49.63183
+  },
+  {
+   "osm_id": "way/793860820",
+   "nome": "Rodoviária de São Bento do Sul",
+   "cidade": "São Bento do Sul",
+   "uf": "SC",
+   "lat": -26.24664,
+   "lng": -49.3866
+  },
+  {
+   "osm_id": "way/462366487",
+   "nome": "Rodoviária de Tubarão",
+   "cidade": "Tubarão",
+   "uf": "SC",
+   "lat": -28.47474,
+   "lng": -49.01394
+  },
+  {
+   "osm_id": "node/6571049879",
+   "nome": "Terminal Rodoviário Irio Zardo",
+   "cidade": "Videira",
+   "uf": "SC",
+   "lat": -27.02536,
+   "lng": -51.14534
+  },
+  {
+   "osm_id": "way/246793619",
+   "nome": "Estação Rodoviária de Xanxerê",
+   "cidade": "Xanxerê",
+   "uf": "SC",
+   "lat": -26.87319,
+   "lng": -52.40376
+  },
+  {
+   "osm_id": "way/82757116",
+   "nome": "Terminal Rodoviário José Rollemberg Leite",
+   "cidade": "Aracaju",
+   "uf": "SE",
+   "lat": -10.9166,
+   "lng": -37.0886
+  },
+  {
+   "osm_id": "way/665093085",
+   "nome": "Terminal Rodoviário de Estância",
+   "cidade": "Estância",
+   "uf": "SE",
+   "lat": -11.27406,
+   "lng": -37.44732
+  },
+  {
+   "osm_id": "way/1152291721",
+   "nome": "Terminal Rodoviário Interestadual de Itabaiana",
+   "cidade": "Itabaiana",
+   "uf": "SE",
+   "lat": -10.6875,
+   "lng": -37.43131
+  },
+  {
+   "osm_id": "way/267157933",
+   "nome": "Terminal Rodoviário de Lagarto",
+   "cidade": "Lagarto",
+   "uf": "SE",
+   "lat": -10.92052,
+   "lng": -37.67158
+  },
+  {
+   "osm_id": "way/817664542",
+   "nome": "Terminal Rodoviário de Tobias Barreto",
+   "cidade": "Tobias Barreto",
+   "uf": "SE",
+   "lat": -11.18543,
+   "lng": -37.99892
+  },
+  {
+   "osm_id": "way/517992492",
+   "nome": "Rodoviária de Americana",
+   "cidade": "Americana",
+   "uf": "SP",
+   "lat": -22.73435,
+   "lng": -47.31061
+  },
+  {
+   "osm_id": "node/2429551271",
+   "nome": "Estação Rodoviária Salim Oazi",
+   "cidade": "Amparo",
+   "uf": "SP",
+   "lat": -22.70106,
+   "lng": -46.76922
+  },
+  {
+   "osm_id": "way/520580591",
+   "nome": "Rodoviária de Andradina",
+   "cidade": "Andradina",
+   "uf": "SP",
+   "lat": -20.9024,
+   "lng": -51.37776
+  },
+  {
+   "osm_id": "way/229949201",
+   "nome": "Terminal Rodoviário de Aparecida",
+   "cidade": "Aparecida",
+   "uf": "SP",
+   "lat": -22.84244,
+   "lng": -45.23089
+  },
+  {
+   "osm_id": "way/199425161",
+   "nome": "Terminal Rodoviário de Araçatuba",
+   "cidade": "Araçatuba",
+   "uf": "SP",
+   "lat": -21.2165,
+   "lng": -50.4371
+  },
+  {
+   "osm_id": "way/218731326",
+   "nome": "Rodoviária de Araraquara",
+   "cidade": "Araraquara",
+   "uf": "SP",
+   "lat": -21.80721,
+   "lng": -48.17442
+  },
+  {
+   "osm_id": "way/521339546",
+   "nome": "Estação Rodoviária Padre João Modesti",
+   "cidade": "Araras",
+   "uf": "SP",
+   "lat": -22.35959,
+   "lng": -47.39158
+  },
+  {
+   "osm_id": "way/237140672",
+   "nome": "Terminal Rodoviário de Assis",
+   "cidade": "Assis",
+   "uf": "SP",
+   "lat": -22.65649,
+   "lng": -50.41803
+  },
+  {
+   "osm_id": "way/231387237",
+   "nome": "Terminal Rodoviário da Estância de Atibaia",
+   "cidade": "Atibaia",
+   "uf": "SP",
+   "lat": -23.11481,
+   "lng": -46.55804
+  },
+  {
+   "osm_id": "node/2210128071",
+   "nome": "Terminal Rodoviário Manoel Rodrigues",
+   "cidade": "Avaré",
+   "uf": "SP",
+   "lat": -23.09589,
+   "lng": -48.92833
+  },
+  {
+   "osm_id": "way/544215954",
+   "nome": "Terminal Rodoviário de Barretos",
+   "cidade": "Barretos",
+   "uf": "SP",
+   "lat": -20.55437,
+   "lng": -48.57832
+  },
+  {
+   "osm_id": "way/312572589",
+   "nome": "Terminal Rodoviário de Barueri",
+   "cidade": "Barueri",
+   "uf": "SP",
+   "lat": -23.51208,
+   "lng": -46.87545
+  },
+  {
+   "osm_id": "way/555979302",
+   "nome": "Terminal Rodoviário de Batatais",
+   "cidade": "Batatais",
+   "uf": "SP",
+   "lat": -20.88652,
+   "lng": -47.58428
+  },
+  {
+   "osm_id": "way/520585368",
+   "nome": "Terminal Rodoviário de Bauru",
+   "cidade": "Bauru",
+   "uf": "SP",
+   "lat": -22.31259,
+   "lng": -49.06853
+  },
+  {
+   "osm_id": "node/7787467670",
+   "nome": "Terminal Rodoviário de Bebedouro",
+   "cidade": "Bebedouro",
+   "uf": "SP",
+   "lat": -20.93808,
+   "lng": -48.48911
+  },
+  {
+   "osm_id": "way/1237904508",
+   "nome": "Rodoviária de Bertioga",
+   "cidade": "Bertioga",
+   "uf": "SP",
+   "lat": -23.8041,
+   "lng": -46.08079
+  },
+  {
+   "osm_id": "way/202167506",
+   "nome": "Terminal Rodoviário de Birigui",
+   "cidade": "Birigui",
+   "uf": "SP",
+   "lat": -21.29328,
+   "lng": -50.3475
+  },
+  {
+   "osm_id": "way/315311266",
+   "nome": "Terminal Rodoviário de Boituva",
+   "cidade": "Boituva",
+   "uf": "SP",
+   "lat": -23.28451,
+   "lng": -47.67562
+  },
+  {
+   "osm_id": "way/229487274",
+   "nome": "Terminal Rodoviário de Botucatu",
+   "cidade": "Botucatu",
+   "uf": "SP",
+   "lat": -22.87823,
+   "lng": -48.44617
+  },
+  {
+   "osm_id": "way/489962566",
+   "nome": "Rodoterminal de Bragança Paulista",
+   "cidade": "Bragança Paulista",
+   "uf": "SP",
+   "lat": -22.94057,
+   "lng": -46.53883
+  },
+  {
+   "osm_id": "way/530653161",
+   "nome": "Rodoviária de Caçapava",
+   "cidade": "Caçapava",
+   "uf": "SP",
+   "lat": -23.11007,
+   "lng": -45.70815
+  },
+  {
+   "osm_id": "way/151846469",
+   "nome": "Terminal Rodoviário Dr. Ramos de Azevedo",
+   "cidade": "Campinas",
+   "uf": "SP",
+   "lat": -22.90589,
+   "lng": -47.0725
+  },
+  {
+   "osm_id": "way/829500619",
+   "nome": "Terminal Rodoviário de Campos do Jordão",
+   "cidade": "Campos do Jordão",
+   "uf": "SP",
+   "lat": -22.72473,
+   "lng": -45.58035
+  },
+  {
+   "osm_id": "relation/14739623",
+   "nome": "Terminal Rodoviário Antonio Enei Neto",
+   "cidade": "Capão Bonito",
+   "uf": "SP",
+   "lat": -24.00168,
+   "lng": -48.34494
+  },
+  {
+   "osm_id": "way/1128052289",
+   "nome": "Rodoviária de Capivari",
+   "cidade": "Capivari",
+   "uf": "SP",
+   "lat": -22.99616,
+   "lng": -47.5033
+  },
+  {
+   "osm_id": "way/256244009",
+   "nome": "Terminal Rodoviário Aldo Navarro Magalhães",
+   "cidade": "Caraguatatuba",
+   "uf": "SP",
+   "lat": -23.62374,
+   "lng": -45.42708
+  },
+  {
+   "osm_id": "way/578262467",
+   "nome": "Terminal Rodoviário de Carapicuíba",
+   "cidade": "Carapicuíba",
+   "uf": "SP",
+   "lat": -23.51914,
+   "lng": -46.83596
+  },
+  {
+   "osm_id": "way/430109694",
+   "nome": "Rodoviária de Catanduva",
+   "cidade": "Catanduva",
+   "uf": "SP",
+   "lat": -21.12509,
+   "lng": -48.98434
+  },
+  {
+   "osm_id": "way/242395854",
+   "nome": "Terminal Rodoviário de Cerquilho",
+   "cidade": "Cerquilho",
+   "uf": "SP",
+   "lat": -23.15976,
+   "lng": -47.74632
+  },
+  {
+   "osm_id": "way/1500883725",
+   "nome": "Terminal Rodoviário Ayrton Senna da Silva",
+   "cidade": "Cubatão",
+   "uf": "SP",
+   "lat": -23.88798,
+   "lng": -46.4291
+  },
+  {
+   "osm_id": "node/5073893241",
+   "nome": "Rodoviária de Dracena",
+   "cidade": "Dracena",
+   "uf": "SP",
+   "lat": -21.49135,
+   "lng": -51.53886
+  },
+  {
+   "osm_id": "way/743717788",
+   "nome": "Rodoviária de Embu das Artes",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "lat": -23.65587,
+   "lng": -46.8526
+  },
+  {
+   "osm_id": "way/720359043",
+   "nome": "Terminal Rodoviário Antônio Nossa",
+   "cidade": "Fernandópolis",
+   "uf": "SP",
+   "lat": -20.27363,
+   "lng": -50.25305
+  },
+  {
+   "osm_id": "way/302848573",
+   "nome": "Rodoviária de Franca",
+   "cidade": "Franca",
+   "uf": "SP",
+   "lat": -20.5324,
+   "lng": -47.38963
+  },
+  {
+   "osm_id": "way/1265988337",
+   "nome": "Terminal Rodoviário Quinzinho Fernandes",
+   "cidade": "Guaratinguetá",
+   "uf": "SP",
+   "lat": -22.8199,
+   "lng": -45.19527
+  },
+  {
+   "osm_id": "way/696785771",
+   "nome": "Terminal Rodoviário do Guarujá",
+   "cidade": "Guarujá",
+   "uf": "SP",
+   "lat": -23.98433,
+   "lng": -46.26656
+  },
+  {
+   "osm_id": "relation/9689620",
+   "nome": "Terminal Rodoviário de Guarulhos",
+   "cidade": "Guarulhos",
+   "uf": "SP",
+   "lat": -23.44861,
+   "lng": -46.49695
+  },
+  {
+   "osm_id": "way/520587985",
+   "nome": "Rodoviária de Ibitinga",
+   "cidade": "Ibitinga",
+   "uf": "SP",
+   "lat": -21.75596,
+   "lng": -48.83336
+  },
+  {
+   "osm_id": "way/820265563",
+   "nome": "Terminal Rodoviário Vereador Maurílio Gonçalves Pinto",
+   "cidade": "Indaiatuba",
+   "uf": "SP",
+   "lat": -23.10987,
+   "lng": -47.20952
+  },
+  {
+   "osm_id": "way/557388585",
+   "nome": "Rodoviária de Itanhaém",
+   "cidade": "Itanhaém",
+   "uf": "SP",
+   "lat": -24.18481,
+   "lng": -46.81794
+  },
+  {
+   "osm_id": "way/290053395",
+   "nome": "Rodoviária de Itapetininga",
+   "cidade": "Itapetininga",
+   "uf": "SP",
+   "lat": -23.58133,
+   "lng": -48.03267
+  },
+  {
+   "osm_id": "way/199289659",
+   "nome": "Rodoviária de Itapeva",
+   "cidade": "Itapeva",
+   "uf": "SP",
+   "lat": -23.98111,
+   "lng": -48.87973
+  },
+  {
+   "osm_id": "way/543953280",
+   "nome": "Rodoviária Municipal de Itapira",
+   "cidade": "Itapira",
+   "uf": "SP",
+   "lat": -22.42951,
+   "lng": -46.82311
+  },
+  {
+   "osm_id": "way/234708935",
+   "nome": "Terminal Rodoviário Carmine Angelucci",
+   "cidade": "Itararé",
+   "uf": "SP",
+   "lat": -24.1125,
+   "lng": -49.33766
+  },
+  {
+   "osm_id": "way/681377421",
+   "nome": "Rodoviária Nova de Itatiba",
+   "cidade": "Itatiba",
+   "uf": "SP",
+   "lat": -23.00894,
+   "lng": -46.84207
+  },
+  {
+   "osm_id": "way/520615546",
+   "nome": "Rodoviária Dom José Varani",
+   "cidade": "Jaboticabal",
+   "uf": "SP",
+   "lat": -21.26556,
+   "lng": -48.31599
+  },
+  {
+   "osm_id": "way/397905521",
+   "nome": "Rodoviária de Jacareí",
+   "cidade": "Jacareí",
+   "uf": "SP",
+   "lat": -23.27765,
+   "lng": -45.95435
+  },
+  {
+   "osm_id": "way/556252611",
+   "nome": "Terminal Rodoviário de Jaguariúna",
+   "cidade": "Jaguariúna",
+   "uf": "SP",
+   "lat": -22.70394,
+   "lng": -46.99263
+  },
+  {
+   "osm_id": "way/904820529",
+   "nome": "Terminal Rodoviário de Jales",
+   "cidade": "Jales",
+   "uf": "SP",
+   "lat": -20.27594,
+   "lng": -50.54798
+  },
+  {
+   "osm_id": "way/520617228",
+   "nome": "Terminal Rodoviário de Jaú",
+   "cidade": "Jaú",
+   "uf": "SP",
+   "lat": -22.29823,
+   "lng": -48.56007
+  },
+  {
+   "osm_id": "way/156066174",
+   "nome": "Terminal Rodoviário de Limeira",
+   "cidade": "Limeira",
+   "uf": "SP",
+   "lat": -22.56528,
+   "lng": -47.39814
+  },
+  {
+   "osm_id": "way/799519048",
+   "nome": "Terminal Rodoviário de Lorena",
+   "cidade": "Lorena",
+   "uf": "SP",
+   "lat": -22.74011,
+   "lng": -45.11952
+  },
+  {
+   "osm_id": "relation/14462509",
+   "nome": "Terminal Rodoviário de Marília",
+   "cidade": "Marília",
+   "uf": "SP",
+   "lat": -22.23071,
+   "lng": -49.92252
+  },
+  {
+   "osm_id": "way/230503744",
+   "nome": "Rodoviária Municipal de Matão",
+   "cidade": "Matão",
+   "uf": "SP",
+   "lat": -21.59933,
+   "lng": -48.36499
+  },
+  {
+   "osm_id": "way/434913996",
+   "nome": "Terminal Rodoviário de Mirassol",
+   "cidade": "Mirassol",
+   "uf": "SP",
+   "lat": -20.81399,
+   "lng": -49.51418
+  },
+  {
+   "osm_id": "way/563129509",
+   "nome": "Rodoviária de Mococa",
+   "cidade": "Mococa",
+   "uf": "SP",
+   "lat": -21.46501,
+   "lng": -47.00016
+  },
+  {
+   "osm_id": "way/323846219",
+   "nome": "Terminal Rodoviário Geraldo Scavone",
+   "cidade": "Mogi das Cruzes",
+   "uf": "SP",
+   "lat": -23.51466,
+   "lng": -46.18354
+  },
+  {
+   "osm_id": "way/589275195",
+   "nome": "Rodoviária Municipal de Mogi Mirim",
+   "cidade": "Mogi Mirim",
+   "uf": "SP",
+   "lat": -22.44792,
+   "lng": -46.98103
+  },
+  {
+   "osm_id": "way/1273177296",
+   "nome": "Terminal Rodoviário de Mongaguá",
+   "cidade": "Mongaguá",
+   "uf": "SP",
+   "lat": -24.09973,
+   "lng": -46.63737
+  },
+  {
+   "osm_id": "node/5852346768",
+   "nome": "Rodoviária de Monte Alto",
+   "cidade": "Monte Alto",
+   "uf": "SP",
+   "lat": -21.25962,
+   "lng": -48.49763
+  },
+  {
+   "osm_id": "way/291010333",
+   "nome": "Estação Rodoviária Paschoal Lamana",
+   "cidade": "Olímpia",
+   "uf": "SP",
+   "lat": -20.73837,
+   "lng": -48.9109
+  },
+  {
+   "osm_id": "way/184368848",
+   "nome": "Terminal Rodoviário de Orlândia",
+   "cidade": "Orlândia",
+   "uf": "SP",
+   "lat": -20.72688,
+   "lng": -47.88476
+  },
+  {
+   "osm_id": "way/153043553",
+   "nome": "Rodoviária de Osasco",
+   "cidade": "Osasco",
+   "uf": "SP",
+   "lat": -23.52698,
+   "lng": -46.77617
+  },
+  {
+   "osm_id": "way/598431802",
+   "nome": "Terminal Rodoviário Vereador João Frausino",
+   "cidade": "Ourinhos",
+   "uf": "SP",
+   "lat": -22.96729,
+   "lng": -49.86667
+  },
+  {
+   "osm_id": "way/191255738",
+   "nome": "Paulínia Rodoviária Shopping",
+   "cidade": "Paulínia",
+   "uf": "SP",
+   "lat": -22.78264,
+   "lng": -47.15458
+  },
+  {
+   "osm_id": "way/386573130",
+   "nome": "Terminal Rodoviário de Pederneiras",
+   "cidade": "Pederneiras",
+   "uf": "SP",
+   "lat": -22.34706,
+   "lng": -48.78066
+  },
+  {
+   "osm_id": "way/554021482",
+   "nome": "Terminal Rodoviário Vereador João Castelo",
+   "cidade": "Pedreira",
+   "uf": "SP",
+   "lat": -22.73664,
+   "lng": -46.89195
+  },
+  {
+   "osm_id": "relation/5371592",
+   "nome": "Terminal Rodoviário de Penápolis",
+   "cidade": "Penápolis",
+   "uf": "SP",
+   "lat": -21.42013,
+   "lng": -50.08353
+  },
+  {
+   "osm_id": "way/233664935",
+   "nome": "Terminal Rodoviário de Peruíbe",
+   "cidade": "Peruíbe",
+   "uf": "SP",
+   "lat": -24.31909,
+   "lng": -47.00571
+  },
+  {
+   "osm_id": "way/557709385",
+   "nome": "Terminal Rodoviário de Piedade",
+   "cidade": "Piedade",
+   "uf": "SP",
+   "lat": -23.70698,
+   "lng": -47.42309
+  },
+  {
+   "osm_id": "way/1273065347",
+   "nome": "Rodoviária Nova de Pindamonhangaba",
+   "cidade": "Pindamonhangaba",
+   "uf": "SP",
+   "lat": -22.98772,
+   "lng": -45.46733
+  },
+  {
+   "osm_id": "way/213922123",
+   "nome": "Terminal Rodoviário de Moreira César",
+   "cidade": "Pindamonhangaba",
+   "uf": "SP",
+   "lat": -22.91392,
+   "lng": -45.36749
+  },
+  {
+   "osm_id": "way/367020608",
+   "nome": "Terminal Rodoviário de Piracicaba",
+   "cidade": "Piracicaba",
+   "uf": "SP",
+   "lat": -22.73144,
+   "lng": -47.64807
+  },
+  {
+   "osm_id": "way/556811874",
+   "nome": "Rodoviária de Pirassununga",
+   "cidade": "Pirassununga",
+   "uf": "SP",
+   "lat": -21.99624,
+   "lng": -47.43108
+  },
+  {
+   "osm_id": "way/549558316",
+   "nome": "Rodoviária Municipal de Pontal",
+   "cidade": "Pontal",
+   "uf": "SP",
+   "lat": -21.02611,
+   "lng": -48.0374
+  },
+  {
+   "osm_id": "way/666520411",
+   "nome": "Rodoviária de Porto Feliz",
+   "cidade": "Porto Feliz",
+   "uf": "SP",
+   "lat": -23.21863,
+   "lng": -47.52169
+  },
+  {
+   "osm_id": "way/306463201",
+   "nome": "Rodoviária de Porto Ferreira",
+   "cidade": "Porto Ferreira",
+   "uf": "SP",
+   "lat": -21.85786,
+   "lng": -47.48761
+  },
+  {
+   "osm_id": "way/389535406",
+   "nome": "Terminal Urbano e Rodoviário Tático",
+   "cidade": "Praia Grande",
+   "uf": "SP",
+   "lat": -24.02891,
+   "lng": -46.49612
+  },
+  {
+   "osm_id": "way/350345431",
+   "nome": "Rodoviária Tude Bastos",
+   "cidade": "Praia Grande",
+   "uf": "SP",
+   "lat": -23.99883,
+   "lng": -46.41462
+  },
+  {
+   "osm_id": "way/198814486",
+   "nome": "Terminal Rodoviário de Presidente Epitácio",
+   "cidade": "Presidente Epitácio",
+   "uf": "SP",
+   "lat": -21.76103,
+   "lng": -52.10491
+  },
+  {
+   "osm_id": "relation/3210822",
+   "nome": "Terminal Rodoviário Comendador José Lemes Soares",
+   "cidade": "Presidente Prudente",
+   "uf": "SP",
+   "lat": -22.13089,
+   "lng": -51.38778
+  },
+  {
+   "osm_id": "node/6917189485",
+   "nome": "Terminal Rodoviário de Registro",
+   "cidade": "Registro",
+   "uf": "SP",
+   "lat": -24.49258,
+   "lng": -47.83807
+  },
+  {
+   "osm_id": "way/397181155",
+   "nome": "Terminal Rodoviário de Ribeirão Preto",
+   "cidade": "Ribeirão Preto",
+   "uf": "SP",
+   "lat": -21.17395,
+   "lng": -47.8145
+  },
+  {
+   "osm_id": "way/1395251852",
+   "nome": "Rodoviária de Rio Claro",
+   "cidade": "Rio Claro",
+   "uf": "SP",
+   "lat": -22.4169,
+   "lng": -47.57584
+  },
+  {
+   "osm_id": "way/806685775",
+   "nome": "Terminal Rodoviário de Salto",
+   "cidade": "Salto",
+   "uf": "SP",
+   "lat": -23.19715,
+   "lng": -47.30189
+  },
+  {
+   "osm_id": "way/495778942",
+   "nome": "Terminal Rodoviário de Santa Cruz do Rio Pardo",
+   "cidade": "Santa Cruz do Rio Pardo",
+   "uf": "SP",
+   "lat": -22.90273,
+   "lng": -49.62258
+  },
+  {
+   "osm_id": "way/341362279",
+   "nome": "Terminal Rodoviário de Santo André",
+   "cidade": "Santo André",
+   "uf": "SP",
+   "lat": -23.63884,
+   "lng": -46.5378
+  },
+  {
+   "osm_id": "way/215071969",
+   "nome": "Estação Rodoviária Jaime Rodrigues Estrela Júnior",
+   "cidade": "Santos",
+   "uf": "SP",
+   "lat": -23.93535,
+   "lng": -46.33306
+  },
+  {
+   "osm_id": "way/565918799",
+   "nome": "Rodoviária de São Bernardo do Campo",
+   "cidade": "São Bernardo do Campo",
+   "uf": "SP",
+   "lat": -23.7276,
+   "lng": -46.57441
+  },
+  {
+   "osm_id": "node/9823832120",
+   "nome": "Rodoviária de São Carlos",
+   "cidade": "São Carlos",
+   "uf": "SP",
+   "lat": -22.00536,
+   "lng": -47.88948
+  },
+  {
+   "osm_id": "way/169800484",
+   "nome": "Rodoviária de São João da Boa Vista",
+   "cidade": "São João da Boa Vista",
+   "uf": "SP",
+   "lat": -21.98932,
+   "lng": -46.79272
+  },
+  {
+   "osm_id": "way/558646819",
+   "nome": "Terminal Rodoviário de São Joaquim da Barra",
+   "cidade": "São Joaquim da Barra",
+   "uf": "SP",
+   "lat": -20.57662,
+   "lng": -47.86941
+  },
+  {
+   "osm_id": "way/684230291",
+   "nome": "Terminal Rodoviário de São José do Rio Pardo",
+   "cidade": "São José do Rio Pardo",
+   "uf": "SP",
+   "lat": -21.59573,
+   "lng": -46.89256
+  },
+  {
+   "osm_id": "way/319093061",
+   "nome": "Estação Rodoviária Governador Laudo Natel",
+   "cidade": "São José do Rio Preto",
+   "uf": "SP",
+   "lat": -20.80922,
+   "lng": -49.37721
+  },
+  {
+   "osm_id": "way/217887896",
+   "nome": "Terminal Rodoviário Frederico Ozanam",
+   "cidade": "São José dos Campos",
+   "uf": "SP",
+   "lat": -23.19327,
+   "lng": -45.87817
+  },
+  {
+   "osm_id": "relation/8546826",
+   "nome": "Terminal Rodoviário Tietê (Governador Carvalho Pinto)",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5163,
+   "lng": -46.6235
+  },
+  {
+   "osm_id": "node/4593556120",
+   "nome": "Terminal Rodoviário Barra Funda",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5256,
+   "lng": -46.6672
+  },
+  {
+   "osm_id": "way/191734182",
+   "nome": "Terminal Rodoviário Jabaquara",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "lat": -23.64602,
+   "lng": -46.64203
+  },
+  {
+   "osm_id": "way/178301572",
+   "nome": "Terminal Rodoviário de São Roque",
+   "cidade": "São Roque",
+   "uf": "SP",
+   "lat": -23.5319,
+   "lng": -47.13279
+  },
+  {
+   "osm_id": "way/1264216513",
+   "nome": "Terminal Rodoviário de São Sebastião",
+   "cidade": "São Sebastião",
+   "uf": "SP",
+   "lat": -23.80409,
+   "lng": -45.40503
+  },
+  {
+   "osm_id": "way/1235056171",
+   "nome": "Rodoviária de São Vicente",
+   "cidade": "São Vicente",
+   "uf": "SP",
+   "lat": -23.96428,
+   "lng": -46.39149
+  },
+  {
+   "osm_id": "way/137273378",
+   "nome": "Terminal Rodoviário de Sorocaba (Rodo Center)",
+   "cidade": "Sorocaba",
+   "uf": "SP",
+   "lat": -23.50669,
+   "lng": -47.45662
+  },
+  {
+   "osm_id": "way/553168461",
+   "nome": "Rodoviária de Sumaré",
+   "cidade": "Sumaré",
+   "uf": "SP",
+   "lat": -22.81792,
+   "lng": -47.26776
+  },
+  {
+   "osm_id": "way/304391040",
+   "nome": "Terminal Rodoviário de Taquaritinga",
+   "cidade": "Taquaritinga",
+   "uf": "SP",
+   "lat": -21.4116,
+   "lng": -48.49928
+  },
+  {
+   "osm_id": "way/479940212",
+   "nome": "Rodoviária Nova de Taubaté",
+   "cidade": "Taubaté",
+   "uf": "SP",
+   "lat": -23.02011,
+   "lng": -45.53603
+  },
+  {
+   "osm_id": "way/555971689",
+   "nome": "Terminal Rodoviário de Tremembé",
+   "cidade": "Tremembé",
+   "uf": "SP",
+   "lat": -22.96371,
+   "lng": -45.54771
+  },
+  {
+   "osm_id": "way/199422722",
+   "nome": "Terminal Rodoviário Geraldo Seiscento",
+   "cidade": "Tupã",
+   "uf": "SP",
+   "lat": -21.94073,
+   "lng": -50.52183
+  },
+  {
+   "osm_id": "node/12586140301",
+   "nome": "Rodoviária de Ubatuba",
+   "cidade": "Ubatuba",
+   "uf": "SP",
+   "lat": -23.43577,
+   "lng": -45.0751
+  },
+  {
+   "osm_id": "node/2208933792",
+   "nome": "Rodoviária e Terminal Urbano de Valinhos",
+   "cidade": "Valinhos",
+   "uf": "SP",
+   "lat": -22.97204,
+   "lng": -46.99571
+  },
+  {
+   "osm_id": "way/430177779",
+   "nome": "Terminal Rodoviário de Votuporanga",
+   "cidade": "Votuporanga",
+   "uf": "SP",
+   "lat": -20.41047,
+   "lng": -49.96438
+  },
+  {
+   "osm_id": "node/6130989685",
+   "nome": "Terminal Rodoviário de Araguaína",
+   "cidade": "Araguaína",
+   "uf": "TO",
+   "lat": -7.18923,
+   "lng": -48.22231
+  },
+  {
+   "osm_id": "way/908564045",
+   "nome": "Terminal Rodoviário de Gurupi",
+   "cidade": "Gurupi",
+   "uf": "TO",
+   "lat": -11.7365,
+   "lng": -49.06896
+  },
+  {
+   "osm_id": "way/255285386",
+   "nome": "Rodoviária de Palmas",
+   "cidade": "Palmas",
+   "uf": "TO",
+   "lat": -10.25684,
+   "lng": -48.31294
+  },
+  {
+   "osm_id": "node/5571556421",
+   "nome": "Terminal Rodoviário de Porto Nacional",
+   "cidade": "Porto Nacional",
+   "uf": "TO",
+   "lat": -10.7284,
+   "lng": -48.40928
+  }
+ ]
+}
