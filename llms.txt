@@ -13,7 +13,7 @@ Como funciona: você busca (origem, destino e data, aqui no site); você compara
 - [Seguro viagem](https://descontobus.com.br/servicos/seguro-viagem/): Quer incluir seguro viagem? É opcional, e você vê as coberturas de cada plano antes de contratar.
 - [Pacote turístico](https://descontobus.com.br/servicos/pacote-turistico/): Passagem, hospedagem e passeios num pedido só, com o valor de cada parte por escrito.
 - [Hospedagem](https://descontobus.com.br/servicos/hospedagem/): Escolha a cidade e as datas e veja as ofertas de hospedagem no Brasil.
-- [Aluguel de carros](https://descontobus.com.br/servicos/aluguel-de-carros/): Carro no destino, com as regras da locadora explicadas antes de reservar.
+- [Aluguel de carros](https://descontobus.com.br/servicos/aluguel-de-carros/): Carro no destino. Veja as ofertas e confira as regras da locadora antes de reservar.
 - [Produtos Digitais de Turismo & Viagens](https://descontobus.com.br/servicos/produtos-digitais/): Roteiros, guias e checklists de viagem em formato digital, para usar no celular.
 
 ## Páginas principais
