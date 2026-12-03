@@ -1,1 +1,1 @@
-[{"id":"vbex","name":"VBex","url":"https://cotacao.vbex.com.br/","affiliate":false,"kind":"vbex","condition":"mesma_uf","ufs":["SP"],"order":1}]
+[{"id":"vbex","name":"VBex","url":"https://cotacao.vbex.com.br/","affiliate":false,"kind":"vbex","condition":"mesma_uf","ufs":["SP"],"order":1},{"id":"melhor-envio","name":"Melhor Envio","url":"https://melhorenvio.com.br/p/3cxZFokQQb","affiliate":true,"kind":"melhor-envio","condition":"sempre","ufs":[],"order":2}]
