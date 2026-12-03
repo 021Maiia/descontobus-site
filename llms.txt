@@ -8,7 +8,7 @@ Como funciona: você busca (origem, destino e data, aqui no site); você compara
 - [Passagens rodoviárias](https://descontobus.com.br/servicos/passagens-de-onibus/): Você escolhe o horário e o assento e vê a taxa de serviço separada antes de pagar.
 - [Passagens aéreas](https://descontobus.com.br/servicos/passagens-aereas/): Antes de pagar, você vê o que a tarifa inclui e a regra para remarcar.
 - [Fretamento de ônibus e vans](https://descontobus.com.br/servicos/grupos-e-fretamento/): O fretamento é contratado pelo grupo, com empresa autorizada pela ANTT. A gente organiza e acompanha.
-- [Envio de encomendas pelo ônibus](https://descontobus.com.br/servicos/envio-de-encomendas/): O envio é feito pela transportadora, com preço, prazo e local de retirada informados antes.
+- [Envio de encomendas](https://descontobus.com.br/servicos/envio-de-encomendas/): Informe a rota e o tamanho do volume e veja onde cotar.
 - [Descontobus Corp](https://descontobus.com.br/servicos/viagens-para-empresas/): Sem mensalidade: a empresa paga uma taxa por emissão, mostrada em cada pedido.
 - [Seguro viagem](https://descontobus.com.br/servicos/seguro-viagem/): Quer incluir seguro viagem? É opcional, e você vê as coberturas de cada plano antes de contratar.
 - [Pacote turístico](https://descontobus.com.br/servicos/pacote-turistico/): Passagem, hospedagem e passeios num pedido só, com o valor de cada parte por escrito.
