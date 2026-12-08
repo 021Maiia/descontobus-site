@@ -5,7 +5,7 @@
 Como funciona: você busca (origem, destino e data, aqui no site); você compara (horários, empresas e valores, lado a lado); você escolhe (horário, assento no mapa e os dados dos passageiros); você paga (no ambiente da buson, nossa parceira, vendo antes o total com a taxa de serviço); você embarca (você recebe o bilhete e é só ir para a rodoviária). A taxa de serviço, de 15% da tarifa, entra no total que você vê antes de pagar. Na busca do site, você paga no ambiente da Buson, nossa parceira, que também emite a passagem. Na cotação pelo WhatsApp, paga pelo link ou por Pix, na conta da empresa. A gente nunca pede pagamento em conta de pessoa física. O transporte é feito pela empresa indicada no bilhete.
 
 ## Serviços
-- [Passagens rodoviárias](https://descontobus.com.br/servicos/passagens-de-onibus/): Você escolhe o horário e o assento e vê a taxa de serviço separada antes de pagar.
+- [Passagens rodoviárias](https://descontobus.com.br/servicos/passagens-de-onibus/): Você escolhe o horário e o assento e vê o total com a taxa de serviço antes de pagar.
 - [Passagens aéreas](https://descontobus.com.br/servicos/passagens-aereas/): Antes de pagar, você vê o que a tarifa inclui e a regra para remarcar.
 - [Fretamento de ônibus e vans](https://descontobus.com.br/servicos/grupos-e-fretamento/): O fretamento é contratado pelo grupo, com empresa autorizada pela ANTT. A gente organiza e acompanha.
 - [Envio de encomendas](https://descontobus.com.br/servicos/envio-de-encomendas/): Informe a rota e o tamanho do volume e veja onde cotar.
