@@ -8,6 +8,16 @@
 .lj-search input{flex:1;border:0;outline:0;font:500 16px Barlow,Arial,sans-serif;color:var(--ink);padding:11px 0;background:transparent;min-width:0}
 .lj-trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0 0;padding:0;font-size:14px;color:#DCE3EE}
 .lj-trust li::before{content:"✓ ";color:var(--cyan);font-weight:800}
+.lj-topg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,3vw,40px);align-items:center}.lj-l{min-width:0}
+.lj-ad{background:#fff;color:var(--ink);border-radius:20px;box-shadow:0 18px 44px rgba(1,6,43,.38);padding:16px;display:flex;flex-direction:column;gap:10px}
+.lj-sl{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px;align-items:center}.lj-sl[hidden]{display:none}.lj-sl.on{animation:ljf .45s ease}@keyframes ljf{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+.lj-adimg{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:14px;aspect-ratio:1/1;overflow:hidden}.lj-adimg img{width:100%;height:100%;object-fit:contain}
+.lj-adin{display:flex;flex-direction:column;gap:6px;min-width:0}.lj-adk{color:var(--royal);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.lj-adin h2{margin:0;font:700 1.15rem/1.25 Barlow,Arial,sans-serif;color:var(--navy);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.lj-adin h2 a{color:inherit;text-decoration:none}
+.lj-adin .lj-pr{margin:2px 0}.lj-adgo{align-self:flex-start;min-height:46px}
+.lj-dots{display:flex;align-items:center;gap:8px}.lj-dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:#C9D3E3;cursor:pointer}.lj-dots button[aria-current]{background:var(--royal);width:26px;border-radius:999px}.lj-dots button::after{content:"";display:block;margin:-17px;width:44px;height:44px}.lj-adn{margin-left:auto;font-size:12px;color:var(--muted)}
+@media (max-width:980px){.lj-topg{grid-template-columns:1fr}.lj-ad{margin-top:18px}}
+@media (max-width:600px){.lj-sl{grid-template-columns:120px minmax(0,1fr);gap:12px}.lj-adin h2{font-size:1rem}.lj-adgo{min-height:44px;padding:10px 16px;font-size:14px}}
 .lj-cats{position:sticky;top:72px;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 14px rgba(1,6,43,.06)}
 .lj-cats .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
 .lj-cats .wrap::-webkit-scrollbar{display:none}
