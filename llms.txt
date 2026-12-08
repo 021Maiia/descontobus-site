@@ -2,7 +2,7 @@
 
 > A Descontobus é uma agência de viagens do Rio de Janeiro e atende on-line clientes de todo o Brasil. Emitimos as passagens pelas plataformas contratadas, conforme os horários e as vagas das empresas de transporte. CNPJ 63.144.303/0001-06. Cadastur 63.144.303/0001-06.
 
-Como funciona: você busca (origem, destino e data, aqui no site); você compara (horários, empresas e valores, lado a lado); você escolhe (horário, assento no mapa e os dados dos passageiros); você paga (no ambiente da buson, nossa parceira, com a taxa de serviço separada); você embarca (você recebe o bilhete e é só ir para a rodoviária). A taxa de serviço aparece separada antes de pagar. Na busca do site, você paga no ambiente da Buson, nossa parceira. Na cotação, paga pelo link ou por Pix, sempre na conta da empresa. A gente nunca pede pagamento em conta de pessoa física. O transporte é feito pela empresa indicada no bilhete.
+Como funciona: você busca (origem, destino e data, aqui no site); você compara (horários, empresas e valores, lado a lado); você escolhe (horário, assento no mapa e os dados dos passageiros); você paga (no ambiente da buson, nossa parceira, vendo antes o total com a taxa de serviço); você embarca (você recebe o bilhete e é só ir para a rodoviária). A taxa de serviço, de 15% da tarifa, entra no total que você vê antes de pagar. Na busca do site, você paga no ambiente da Buson, nossa parceira, que também emite a passagem. Na cotação pelo WhatsApp, paga pelo link ou por Pix, na conta da empresa. A gente nunca pede pagamento em conta de pessoa física. O transporte é feito pela empresa indicada no bilhete.
 
 ## Serviços
 - [Passagens rodoviárias](https://descontobus.com.br/servicos/passagens-de-onibus/): Você escolhe o horário e o assento e vê a taxa de serviço separada antes de pagar.
@@ -28,17 +28,17 @@ Como funciona: você busca (origem, destino e data, aqui no site); você compara
 - [Blog](https://descontobus.com.br/blog/): Destinos e dicas de viagem.
 
 ## Rotas
-- [Rio de Janeiro para São Paulo de ônibus](https://descontobus.com.br/rio-sao-paulo/): a partir de R$ 109,99 + taxa de serviço (preço conferido em 08/12/2026)
-- [São Paulo para Rio de Janeiro de ônibus](https://descontobus.com.br/sao-paulo-rio/): a partir de R$ 109,99 + taxa de serviço (preço conferido em 08/12/2026)
-- [Rio de Janeiro para Búzios de ônibus](https://descontobus.com.br/rio-buzios/): a partir de R$ 91,77 + taxa de serviço (preço conferido em 08/12/2026)
-- [Búzios para Rio de Janeiro de ônibus](https://descontobus.com.br/buzios-rio/): a partir de R$ 82,19 + taxa de serviço (preço conferido em 08/12/2026)
-- [Rio de Janeiro para Bom Jesus do Norte de ônibus](https://descontobus.com.br/rio-bom-jesus-do-norte/): a partir de R$ 123,60 + taxa de serviço (preço conferido em 08/12/2026)
-- [São Paulo para Salvador de ônibus](https://descontobus.com.br/sao-paulo-salvador/): a partir de R$ 899,99 + taxa de serviço (preço conferido em 08/12/2026)
-- [São Paulo para Brasília de ônibus](https://descontobus.com.br/sao-paulo-brasilia/): a partir de R$ 275,51 + taxa de serviço (preço conferido em 08/12/2026)
-- [Rio de Janeiro para Vitória de ônibus](https://descontobus.com.br/rio-vitoria/): a partir de R$ 127,18 + taxa de serviço (preço conferido em 08/12/2026)
-- [Rio de Janeiro para Belo Horizonte de ônibus](https://descontobus.com.br/rio-belo-horizonte/): a partir de R$ 190,03 + taxa de serviço (preço conferido em 08/12/2026)
-- [São Paulo para Curitiba de ônibus](https://descontobus.com.br/sao-paulo-curitiba/): a partir de R$ 89,90 + taxa de serviço (preço conferido em 08/12/2026)
-- [São Paulo para Belo Horizonte de ônibus](https://descontobus.com.br/sao-paulo-belo-horizonte/): a partir de R$ 104,90 + taxa de serviço (preço conferido em 08/12/2026)
+- [Rio de Janeiro para São Paulo de ônibus](https://descontobus.com.br/rio-sao-paulo/): a partir de R$ 109,99 + taxa de serviço (para viajar em 15/12/2026, preço conferido em 08/12/2026)
+- [São Paulo para Rio de Janeiro de ônibus](https://descontobus.com.br/sao-paulo-rio/): a partir de R$ 109,99 + taxa de serviço (para viajar em 15/12/2026, preço conferido em 08/12/2026)
+- [Rio de Janeiro para Búzios de ônibus](https://descontobus.com.br/rio-buzios/): a partir de R$ 91,77 + taxa de serviço (para viajar em 15/12/2026, preço conferido em 08/12/2026)
+- [Búzios para Rio de Janeiro de ônibus](https://descontobus.com.br/buzios-rio/): a partir de R$ 82,19 + taxa de serviço (para viajar em 15/12/2026, preço conferido em 08/12/2026)
+- [Rio de Janeiro para Bom Jesus do Norte de ônibus](https://descontobus.com.br/rio-bom-jesus-do-norte/): a partir de R$ 123,60 + taxa de serviço (para viajar em 15/12/2026, preço conferido em 08/12/2026)
+- [São Paulo para Salvador de ônibus](https://descontobus.com.br/sao-paulo-salvador/)
+- [São Paulo para Brasília de ônibus](https://descontobus.com.br/sao-paulo-brasilia/): a partir de R$ 275,51 + taxa de serviço (para viajar em 15/12/2026, preço conferido em 08/12/2026)
+- [Rio de Janeiro para Vitória de ônibus](https://descontobus.com.br/rio-vitoria/): a partir de R$ 127,18 + taxa de serviço (para viajar em 15/12/2026, preço conferido em 08/12/2026)
+- [Rio de Janeiro para Belo Horizonte de ônibus](https://descontobus.com.br/rio-belo-horizonte/): a partir de R$ 190,03 + taxa de serviço (para viajar em 15/12/2026, preço conferido em 08/12/2026)
+- [São Paulo para Curitiba de ônibus](https://descontobus.com.br/sao-paulo-curitiba/)
+- [São Paulo para Belo Horizonte de ônibus](https://descontobus.com.br/sao-paulo-belo-horizonte/): a partir de R$ 111,90 + taxa de serviço (para viajar em 15/12/2026, preço conferido em 08/12/2026)
 
 ## Guias de destino
 - [Belo Horizonte](https://descontobus.com.br/destinos/belo-horizonte/)
@@ -54,8 +54,8 @@ Como funciona: você busca (origem, destino e data, aqui no site); você compara
 ## Perguntas frequentes
 - A Descontobus é uma agência de verdade? Sim. Somos uma agência de viagens com CNPJ e cadastro no Cadastur, do Ministério do Turismo. Os dados da empresa ficam no rodapé de todas as páginas.
 - Quem faz a viagem? A empresa de ônibus ou a companhia aérea que aparece no bilhete. A gente pesquisa, emite e acompanha você até o embarque.
-- Quanto é a taxa de serviço? Depende da viagem. Ela aparece separada da tarifa, por escrito, antes de você pagar. Você só paga se concordar.
-- Como eu pago? Na busca do site, você paga no ambiente da Buson, nossa parceira. Na cotação, paga pelo link ou por Pix, sempre na conta da empresa. A gente nunca pede pagamento em conta de pessoa física.
+- Quanto é a taxa de serviço? É de 15% da tarifa. Na cotação, ela vem numa linha separada, por escrito, e a compra feita com a gente soma R$ 1,48 por pedido. Na busca do site, ela entra no total que você vê antes de pagar. Você só paga se concordar.
+- Como eu pago? Na busca do site, você paga no ambiente da Buson, nossa parceira, que também emite a passagem. Na cotação pelo WhatsApp, paga pelo link ou por Pix, na conta da empresa. A gente nunca pede pagamento em conta de pessoa física.
 - Por que aparece outro nome no Pix? No Pix, aparece o nome ALEXANDRE DE OLIVEIRA MAIA GOMES, que é a razão social da Descontobus (CNPJ 63.144.303/0001-06). É a conta da empresa.
 - Como recebo a passagem? O cartão de embarque chega no mesmo link da cotação. Na hora de embarcar, mostre no celular junto com um documento com foto.
 - Como sei que a passagem é válida? O bilhete é emitido no sistema da própria empresa de transporte e tem o localizador dela. Se quiser, você confere direto com a empresa.
