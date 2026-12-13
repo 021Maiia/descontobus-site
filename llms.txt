@@ -54,7 +54,7 @@ Como funciona: você busca (origem, destino e data, aqui no site); você compara
 ## Perguntas frequentes
 - A Descontobus é uma agência de verdade? Sim. Somos uma agência de viagens com CNPJ e cadastro no Cadastur, do Ministério do Turismo. Os dados da empresa ficam no rodapé de todas as páginas.
 - Quem faz a viagem? A empresa de ônibus ou a companhia aérea que aparece no bilhete. A gente pesquisa, emite e acompanha você até o embarque.
-- Quanto é a taxa de serviço? É de 15% da tarifa. Na cotação, ela vem numa linha separada, por escrito, e a compra feita com a gente soma R$ 1,48 por pedido. Na busca do site, ela entra no total que você vê antes de pagar. Você só paga se concordar.
+- Quanto é a taxa de serviço? É de 15% da tarifa. Na cotação, ela vem numa linha separada, por escrito, e a compra feita com a gente, pelo WhatsApp ou por link de pagamento, soma R$ 1,48 por pedido (R$ 0,99 do Pix e R$ 0,49 da nota fiscal). Na busca do site, ela entra no total que você vê antes de pagar. Você só paga se concordar.
 - Como eu pago? Na busca do site, você paga no ambiente da Buson, nossa parceira, que também emite a passagem. Na cotação pelo WhatsApp, paga pelo link ou por Pix, na conta da empresa. A gente nunca pede pagamento em conta de pessoa física.
 - Por que aparece outro nome no Pix? No Pix, aparece o nome ALEXANDRE DE OLIVEIRA MAIA GOMES, que é a razão social da Descontobus (CNPJ 63.144.303/0001-06). É a conta da empresa.
 - Como recebo a passagem? O cartão de embarque chega no mesmo link da cotação. Na hora de embarcar, mostre no celular junto com um documento com foto.
