@@ -148,10 +148,11 @@ form.qf a.qf-priv{color:var(--royal);text-decoration:underline;font-weight:600}f
 @media (max-width:640px){.buy.bz{padding:18px 14px}.bz-wrap{width:auto;margin:0 -14px}} /* no celular a moldura usa a largura do cartão: com menos de ~320 px o widget vertical ganha rolagem lateral */
 /* v1.67.1 (D-149): altura do widget pela largura da própria moldura (medida no widget real em 19/10): vertical 392, 768-999 248, 1000+ 200; aberto (calendário) 440 */
 .bz-btn-row{margin:14px 0 6px;text-align:center}.bz-btn{display:inline-block;font-size:1.15rem;padding:16px 38px;min-width:min(100%,280px)}
-.bz-wrap{container-type:inline-size}.buson-frame{display:block;width:100%;height:392px;border:0;border-radius:0;box-shadow:none;background:transparent;transition:height .25s ease}
+/* v1.217.6 (D-334): a moldura fica em até 720 px e centralizada; abaixo de 768 px o widget da Buson usa o modelo em coluna, com Somente ida e Ida e volta centralizados e Quando volta inteiro */
+.bz-wrap{container-type:inline-size;width:100%;max-width:720px;margin-left:auto;margin-right:auto}.buson-frame{display:block;width:100%;height:392px;border:0;border-radius:0;box-shadow:none;background:transparent;transition:height .25s ease}
 @container (min-width:768px){.buson-frame{height:248px}.bz-wrap.is-open .buson-frame{height:440px}}
 @container (min-width:1000px){.buson-frame{height:200px}.bz-wrap.is-open .buson-frame{height:440px}}
-@supports not (container-type:inline-size){@media (min-width:860px){.buson-frame{height:248px}.bz-wrap.is-open .buson-frame{height:440px}}@media (min-width:1100px){.buson-frame{height:200px}}}
+
 @media (prefers-reduced-motion:reduce){.buson-frame{transition:none}}
 /* v1.87 (D-174): enquanto o widget não carrega, a moldura guarda o lugar (mesma altura) com um aviso. Sem animação de altura
    nesse tempo: a moldura nascia com 392 px e "encolhia" até a altura do computador, empurrando a página (o pulo do PageSpeed). */
