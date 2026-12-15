@@ -23,6 +23,7 @@ Como funciona: você busca (origem, destino e data, aqui no site); você compara
 - [Todos os nossos trechos](https://descontobus.com.br/trechos/): Linhas de ônibus entre estados, com as empresas de cada trecho.
 - [Loja de viagem](https://descontobus.com.br/loja/): Produtos indicados para viajar melhor.
 - [Dúvidas frequentes](https://descontobus.com.br/duvidas/): Taxa, pagamento, bagagem, remarcação e documentos.
+- [O que a Descontobus entrega](https://descontobus.com.br/entrega/): Conferência antes de fechar, taxa às claras, cancelamento e reembolso por canal.
 - [Quem somos](https://descontobus.com.br/quem-somos/): A empresa e o jeito de trabalhar.
 - [Informações ao viajante](https://descontobus.com.br/informacoes-ao-viajante/): Documentos, bagagem, embarque, remarcação e ajuda em viagem.
 - [Blog](https://descontobus.com.br/blog/): Destinos e dicas de viagem.
