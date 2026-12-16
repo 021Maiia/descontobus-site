@@ -29,17 +29,17 @@ Como funciona: você busca (origem, destino e data, aqui no site); você compara
 - [Blog](https://descontobus.com.br/blog/): Destinos e dicas de viagem.
 
 ## Rotas
-- [Rio de Janeiro para São Paulo de ônibus](https://descontobus.com.br/rio-sao-paulo/): a partir de R$ 123,98 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [São Paulo para Rio de Janeiro de ônibus](https://descontobus.com.br/sao-paulo-rio/): a partir de R$ 124,01 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [Rio de Janeiro para Búzios de ônibus](https://descontobus.com.br/rio-buzios/): a partir de R$ 91,77 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [Búzios para Rio de Janeiro de ônibus](https://descontobus.com.br/buzios-rio/): a partir de R$ 82,19 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [Rio de Janeiro para Bom Jesus do Norte de ônibus](https://descontobus.com.br/rio-bom-jesus-do-norte/): a partir de R$ 143,38 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [São Paulo para Salvador de ônibus](https://descontobus.com.br/sao-paulo-salvador/): a partir de R$ 856,00 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [São Paulo para Brasília de ônibus](https://descontobus.com.br/sao-paulo-brasilia/): a partir de R$ 332,57 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [Rio de Janeiro para Vitória de ônibus](https://descontobus.com.br/rio-vitoria/): a partir de R$ 237,56 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [Rio de Janeiro para Belo Horizonte de ônibus](https://descontobus.com.br/rio-belo-horizonte/): a partir de R$ 120,03 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [São Paulo para Curitiba de ônibus](https://descontobus.com.br/sao-paulo-curitiba/): a partir de R$ 104,99 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
-- [São Paulo para Belo Horizonte de ônibus](https://descontobus.com.br/sao-paulo-belo-horizonte/): a partir de R$ 149,76 + taxa de serviço (para viajar em 22/12/2026, preço conferido em 15/12/2026)
+- [Rio de Janeiro para São Paulo de ônibus](https://descontobus.com.br/rio-sao-paulo/): a partir de R$ 124,99 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [São Paulo para Rio de Janeiro de ônibus](https://descontobus.com.br/sao-paulo-rio/): a partir de R$ 124,99 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [Rio de Janeiro para Búzios de ônibus](https://descontobus.com.br/rio-buzios/): a partir de R$ 91,77 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [Búzios para Rio de Janeiro de ônibus](https://descontobus.com.br/buzios-rio/): a partir de R$ 82,19 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [Rio de Janeiro para Bom Jesus do Norte de ônibus](https://descontobus.com.br/rio-bom-jesus-do-norte/): a partir de R$ 150,54 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [São Paulo para Salvador de ônibus](https://descontobus.com.br/sao-paulo-salvador/): a partir de R$ 1.099,99 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [São Paulo para Brasília de ônibus](https://descontobus.com.br/sao-paulo-brasilia/): a partir de R$ 292,99 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [Rio de Janeiro para Vitória de ônibus](https://descontobus.com.br/rio-vitoria/): a partir de R$ 240,51 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [Rio de Janeiro para Belo Horizonte de ônibus](https://descontobus.com.br/rio-belo-horizonte/): a partir de R$ 120,03 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [São Paulo para Curitiba de ônibus](https://descontobus.com.br/sao-paulo-curitiba/): a partir de R$ 106,90 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
+- [São Paulo para Belo Horizonte de ônibus](https://descontobus.com.br/sao-paulo-belo-horizonte/): a partir de R$ 173,97 + taxa de serviço (para viajar em 23/12/2026, preço conferido em 16/12/2026)
 
 ## Guias de destino
 - [Belo Horizonte](https://descontobus.com.br/destinos/belo-horizonte/)
