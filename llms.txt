@@ -2,7 +2,7 @@
 
 > A Descontobus é uma agência de viagens do Rio de Janeiro e atende on-line clientes de todo o Brasil. Emitimos as passagens pelas plataformas contratadas, conforme os horários e as vagas das empresas de transporte. CNPJ 63.144.303/0001-06. Cadastur 63.144.303/0001-06.
 
-Como funciona: você busca (origem, destino e data, aqui no site); você compara (horários, empresas e valores, lado a lado); você escolhe (horário, assento no mapa e os dados dos passageiros); você paga (no ambiente da buson, nossa parceira, vendo antes o total com a taxa de serviço); você embarca (você recebe o bilhete e é só ir para a rodoviária). A taxa de serviço, de 15% da tarifa, entra no total que você vê antes de pagar. Na busca do site, você paga no ambiente da Buson, nossa parceira, que também emite a passagem. Na cotação pelo WhatsApp, paga pelo link ou por Pix, na conta da empresa. A gente nunca pede pagamento em conta de pessoa física. O transporte é feito pela empresa indicada no bilhete.
+Como funciona: você busca (origem, destino e data, aqui no site); você compara (horários, empresas e valores, lado a lado); você escolhe (horário, assento no mapa e os dados dos passageiros); você paga (no ambiente da buson, nossa parceira, vendo antes o total com a taxa de serviço); você embarca (você recebe o bilhete e é só ir para a rodoviária). A taxa de serviço, de 15% da tarifa, entra no total que você vê antes de pagar. Na busca do site, você paga no ambiente da Buson, nossa parceira, que também emite a passagem, por Pix ou cartão de crédito (Visa, Mastercard, Elo, American Express e Hipercard). Na cotação pelo WhatsApp, paga pelo link ou por Pix, na conta da empresa. A gente nunca pede pagamento em conta de pessoa física. O transporte é feito pela empresa indicada no bilhete.
 
 ## Serviços
 - [Passagens rodoviárias](https://descontobus.com.br/servicos/passagens-de-onibus/): Você escolhe o horário e o assento e vê o total com a taxa de serviço antes de pagar.
@@ -53,10 +53,10 @@ Como funciona: você busca (origem, destino e data, aqui no site); você compara
 - [Vitória](https://descontobus.com.br/destinos/vitoria/)
 
 ## Perguntas frequentes
-- A Descontobus é uma agência de verdade? Sim. Somos uma agência de viagens com CNPJ e cadastro no Cadastur, do Ministério do Turismo. Os dados da empresa ficam no rodapé de todas as páginas.
+- A Descontobus é uma agência de verdade? Sim, mas não somos a viação: quem transporta você é a empresa do bilhete. Somos uma agência de viagens com CNPJ e cadastro no Cadastur, do Ministério do Turismo. Os dados da empresa ficam no rodapé de todas as páginas.
 - Quem faz a viagem? A empresa de ônibus ou a companhia aérea que aparece no bilhete. A gente pesquisa, emite e acompanha você até o embarque.
 - Quanto é a taxa de serviço? Na compra pelo site, no ambiente da Buson, a taxa de serviço é de 15% da tarifa e entra no total que você vê antes de pagar. Na cotação feita com o nosso time, a taxa de serviço é em média de 15% e pode variar de um caso para outro; ela vem numa linha separada, por escrito. Nessa venda feita pela Descontobus, por link de pagamento, soma R$ 1,48 por pedido: é a taxa de transação do banco Asaas para gerar o Pix e a nota fiscal. Essa soma não existe na compra pelo site. Você só paga se concordar.
-- Como eu pago? Na busca do site, você paga no ambiente da Buson, nossa parceira, que também emite a passagem. Na cotação pelo WhatsApp, paga pelo link ou por Pix, na conta da empresa. A gente nunca pede pagamento em conta de pessoa física.
+- Como eu pago? Na busca do site, você paga no ambiente da Buson, nossa parceira, que também emite a passagem, por Pix ou cartão de crédito (Visa, Mastercard, Elo, American Express e Hipercard). Na cotação pelo WhatsApp, paga pelo link ou por Pix, na conta da empresa. A gente nunca pede pagamento em conta de pessoa física.
 - Por que aparece outro nome no Pix? No Pix, aparece o nome ALEXANDRE DE OLIVEIRA MAIA GOMES, que é a razão social da Descontobus (CNPJ 63.144.303/0001-06). É a conta da empresa.
 - Como recebo a passagem? O cartão de embarque chega no mesmo link da cotação. Na hora de embarcar, mostre no celular junto com um documento com foto.
 - Como sei que a passagem é válida? O bilhete é emitido no sistema da própria empresa de transporte e tem o localizador dela. Se quiser, você confere direto com a empresa.
