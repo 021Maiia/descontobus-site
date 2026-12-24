@@ -550,7 +550,6 @@ body.has-mbar{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .mbar .btn{flex:1;height:auto;min-height:48px;margin:0;padding:0 12px;justify-content:center;align-self:stretch}
 .mbar .i{width:20px;height:20px}.mbar .mbar-wa{background:var(--ok);color:#fff}
 body.has-mbar .fab,body.has-mbar .buybar{display:none}
-body.has-mbar .chat-fab{bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
 body.has-mbar .ft .ft-bot{padding-bottom:16px}
 .mf{display:flex;flex-direction:column;flex-wrap:nowrap;gap:14px}.mf>.txt,.mf>.txt>[data-pv]{display:contents}.mf>.txt>*,.mf>.txt>[data-pv]>*{order:1;margin:0}.mf>.fcol{order:2;flex:none!important}.mf .price{line-height:1.1}.mf .price span{display:block;margin-top:4px}.mf .mv,.mf>.txt>[data-pv]>.pdt{order:3}
 .mf>.txt>h1{font-size:2rem!important;line-height:1.05}
@@ -565,4 +564,26 @@ body.has-mbar .ft .ft-bot{padding-bottom:16px}
 .ft .ft-mid,.ft .ft-bot{padding-left:20px;padding-right:20px}
 .wrap.ft-links,.wrap.ft-law{padding-left:20px;padding-right:20px}.ft-links a{min-height:44px}
 .ms .ms-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ms .ms-g a{flex-direction:column;align-items:flex-start;gap:6px;padding:12px;min-height:44px}.ms .ms-g .tx span{display:none}.ms .ms-g .tx b{font-size:14px;line-height:1.25}
+}
+/* v1.232.0 (D-349): âncoras (#comprar, #horarios, #cotar...) param abaixo do topo fixo (e das abas da página), com respiro */
+[id]{scroll-margin-top:calc(var(--hd-h,72px) + 16px)}body:has(nav.ptabs) [id]{scroll-margin-top:calc(var(--hd-h,72px) + 64px)}
+@media (max-width:760px){:root{--hd-h:70px}}
+/* v1.232.0 (D-349): esqueleto da busca da Buson com as cores da marca, enquanto ela não abre */
+.bz-wait .bz-loading{background:#fff;border:1px solid var(--line);padding:18px}
+.bz-wait .bz-loading{pointer-events:auto;cursor:pointer}.bz-sk{display:flex;flex-direction:column;gap:10px;width:100%;max-width:520px;text-align:left}
+.bz-sk i{display:block;font-style:normal;font-weight:600;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-size:15px}
+.bz-sk b{display:block;text-align:center;background:var(--royal);color:#fff;border-radius:10px;padding:14px;font-size:16px}
+.bz-sk small{display:block;text-align:center;color:var(--muted);font-weight:500;font-size:13px}
+.bz-acts .bz-open{min-height:44px;margin:4px 0}.bz-help .bz-open{color:#fff}
+.bz-help .bz-wa{display:inline-flex;align-items:center;min-height:44px}
+/* v1.232.0 (D-349): preço com a categoria e o total estimado com a taxa */
+.ptot{display:block;font-size:.82em;font-weight:600;opacity:.92}.ofr-b .ptot{font-size:12px;margin-top:2px}
+/* v1.232.0 (D-349) item 4: no celular, a Ajuda vira o 3º botão da barra fixa (nada flutua sobre o texto nem sobre a barra) */
+.mbar .mbar-aj{display:none}
+@media (max-width:760px){
+body.has-mbar .chat-fab{display:none!important}
+.mbar .mbar-aj{display:flex;flex:0 0 auto;min-width:64px;padding:0 10px;flex-direction:column;gap:2px;font-size:12.5px;background:#fff;color:var(--navy);border:1px solid var(--line)}
+.mbar .mbar-aj img{width:26px;height:26px;border-radius:50%}
+/* fundo do topo leve no celular (a foto fica atrás de uma camada escura) */
+[style*="--bgm:"]{--bg:var(--bgm)!important}
 }
