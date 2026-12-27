@@ -402,6 +402,8 @@ p.pdt{margin:6px 0 0;font-size:13px}
 .buybar .btn{flex:none;height:46px}
 .has-bb .ft .ft-bot{padding-bottom:96px}
 body:has(.buybar.on):not(.has-mbar) .chat-fab{bottom:calc(86px + env(safe-area-inset-bottom,0px))} /* v1.236.4: a Ajuda sobe acima da barra fixa de compra */
+body:has(.ck) .fab,body:has(.ck) .chat-fab,body:has(.ck) .buybar,body:has(.ck) .mbar{bottom:calc(76px + env(safe-area-inset-bottom,0px))!important} /* v1.236.5: o aviso de cookies não cobre botão flutuante nem barra de compra */
+body:has(.ck):has(.buybar.on) .chat-fab{bottom:calc(160px + env(safe-area-inset-bottom,0px))!important}
 .facts{background:var(--surface);border-bottom:1px solid var(--line)}
 .facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;padding-top:16px;padding-bottom:16px}
 .facts .wrap>div{display:flex;gap:12px;align-items:center}
