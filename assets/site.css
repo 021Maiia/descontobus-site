@@ -580,6 +580,7 @@ body.has-mbar .ft .ft-bot{padding-bottom:16px}
 .bz-acts .bz-open{min-height:44px;margin:4px 0}.bz-help .bz-open{color:#fff}
 .bz-help .bz-wa{display:inline-flex;align-items:center;min-height:44px}
 /* v1.232.0 (D-349): preço com a categoria e o total estimado com a taxa */
+.best{max-width:34rem;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.12);font-size:15px;line-height:1.4}.best b{display:block}
 .ptot{display:block;font-size:.82em;font-weight:600;opacity:.92}.ofr-b .ptot{font-size:12px;margin-top:2px}
 /* v1.232.0 (D-349) item 4: no celular, a Ajuda vira o 3º botão da barra fixa (nada flutua sobre o texto nem sobre a barra) */
 .mbar .mbar-aj{display:none}
