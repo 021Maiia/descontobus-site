@@ -571,12 +571,22 @@ body.has-mbar .ft .ft-bot{padding-bottom:16px}
 /* v1.232.0 (D-349): âncoras (#comprar, #horarios, #cotar...) param abaixo do topo fixo (e das abas da página), com respiro */
 [id]{scroll-margin-top:calc(var(--hd-h,72px) + 16px)}body:has(nav.ptabs) [id]{scroll-margin-top:calc(var(--hd-h,72px) + 64px)}
 @media (max-width:760px){:root{--hd-h:70px}}
-/* v1.232.0 (D-349): esqueleto da busca da Buson com as cores da marca, enquanto ela não abre */
-.bz-wait .bz-loading{background:#fff;border:1px solid var(--line);padding:18px}
-.bz-wait .bz-loading{pointer-events:auto;cursor:pointer}.bz-sk{display:flex;flex-direction:column;gap:10px;width:100%;max-width:520px;text-align:left}
-.bz-sk i{display:block;font-style:normal;font-weight:600;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-size:15px}
-.bz-sk b{display:block;text-align:center;background:var(--royal);color:#fff;border-radius:10px;padding:14px;font-size:16px}
-.bz-sk small{display:block;text-align:center;color:var(--muted);font-weight:500;font-size:13px}
+/* v1.245.0 (D-367): cópia do buscador da Buson, com as medidas dele, enquanto ele não abre */
+.bz-wait .bz-loading{display:block;padding:0;border-radius:0;background:#fff;overflow:hidden}
+.bz-wrap:not(.bz-wait) .bz-loading{display:block;position:absolute;inset:0;overflow:hidden;background:#fff;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease .1s,visibility 0s .35s}
+.bz-wait .bz-loading{pointer-events:auto;cursor:pointer}.bz-sk{position:absolute;top:0;left:0;right:0;box-shadow:0 4px 8px rgba(0,0,0,.1);font-family:Asap,BAF,sans-serif;font-size:16px;font-weight:400;line-height:48px;letter-spacing:normal;color:#8a8c99;text-align:left}
+@font-face{font-family:BAF;src:local("Arial"),local("ArialMT"),local("Helvetica Neue"),local("Helvetica");size-adjust:93%}
+.bz-sk b{display:block;height:60px;line-height:60px;background:#071251;color:#fff;font-size:24px;font-weight:700;text-align:center;white-space:nowrap;overflow:hidden}
+.bz-sk .kt{display:flex;margin:24px 16px 16px;border-bottom:2px solid rgba(7,18,81,.1)}
+.bz-sk .kt i{flex:1;height:44px;line-height:44px;font-style:normal;font-size:12px;text-transform:uppercase;text-align:center;color:#071251;box-sizing:content-box;border-bottom:2px solid transparent}.bz-sk .kt i:first-child{font-weight:700;border-color:#071251}
+.bz-sk .kf{display:block;position:relative;height:240px}.bz-sk .kf>*{position:absolute;box-sizing:border-box;left:16px;height:48px;font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:4px}
+.bz-sk .k3,.bz-sk .k4,.bz-sk .k5,.bz-sk .k6{padding:0 2px 0 42px;background:#f1f2f6}
+.bz-sk .k3{top:0;right:24px}.bz-sk .k4{top:56px;right:24px}.bz-sk .k5{top:112px;width:calc(50% - 24px)}.bz-sk .kf>.k6{top:112px;left:50%;width:calc(48% - 15.36px);opacity:.4}
+.bz-sk .k3::before{content:"";position:absolute;left:12px;top:15px;box-sizing:content-box;width:12px;height:12px;border:3px solid #071251;border-radius:50%}
+.bz-sk .k4 svg{position:absolute;left:13.8px;top:15px}
+.bz-sk u{position:absolute;left:14px;top:16px;box-sizing:content-box;width:13px;height:14px;border:2px solid #071251;border-radius:2px;box-shadow:inset 0 5px 0 -3px #071251}
+.bz-sk u::before{content:"";position:absolute;box-sizing:content-box;left:1px;top:-4px;width:6px;height:3px;border:solid #071251;border-width:0 2px}.bz-sk u::after{content:"";position:absolute;left:2px;top:4px;width:5px;height:5px;background:#071251}.bz-sk .k6 u::after{left:6px;top:7px}
+.bz-sk .k7{top:168px;width:calc(99% - 31.68px);background:#e0e0e0;font-weight:500;line-height:49px;text-align:center}.bz-sk .kf>.k8{top:29px;left:auto;right:28px;border-radius:50%}
 .bz-acts .bz-open{min-height:44px;margin:4px 0}.bz-help .bz-open{color:#fff}
 .bz-help .bz-wa{display:inline-flex;align-items:center;min-height:44px}
 /* v1.232.0 (D-349): preço com a categoria e o total estimado com a taxa */
