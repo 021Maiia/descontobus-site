@@ -369,6 +369,9 @@ section{padding:30px 0}
 .contact .relcta{min-height:100%}
 section[id]{scroll-margin-top:90px}
 @media (max-width:700px){.stepper.sm{grid-template-columns:1fr}.relcta{flex-wrap:wrap;gap:12px 14px;padding:18px}.relcta .ic{width:48px;height:48px;border-radius:14px}.relcta .ic svg{width:28px;height:28px}.relcta>span:not(.ic){flex:1 1 0;min-width:0}.relcta em{flex-basis:100%;padding-left:62px}}
+/* v1.251.0 (D-375): na página de passagem de ônibus, a busca vem logo depois do título no celular; o WhatsApp vem depois */
+.svc-hero.sell .wrap{grid-template-rows:1fr 1fr;row-gap:16px}.svc-hero.sell .txt{align-self:end}.svc-hero.sell .sell-x{align-self:start}.sell-x{display:flex;flex-direction:column;gap:16px;grid-column:1;grid-row:2}.sell-f{display:flex;flex-direction:column;min-width:0;grid-column:2;grid-row:1/3}
+@media (max-width:900px){.svc-hero.sell .wrap{grid-template-rows:none}.sell-f{grid-column:1;grid-row:2}.sell-x{grid-row:3}}
 @media (prefers-reduced-motion:reduce){.js-rv .rv{opacity:1;transform:none;transition:none}.why article,.why .wimg img,.ptn span,.gcard,.relcta,.ddm{transition:none;animation:none}}
 @media screen and (max-width:640px){.ddm{grid-template-columns:1fr;max-height:70vh;overflow:auto;border-radius:0 0 14px 14px}.relcta{flex-wrap:wrap}}
 /* v1.60 (D-140): linhas dos dois WhatsApps (A4), data do preço (A3), nome no Pix (A1) e serviços da página inicial (A7) */
@@ -506,7 +509,7 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 .mtog svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .hd.open .mtog svg path{d:path("M6 6l12 12M18 6L6 18")}
 /* v1.71.0: menu ☰ também no tablet; v1.74.0: os links voltam no computador; v1.75.0: ☰ até 960 px e, de 961 a 1180 px, menu compacto numa linha só (antes quebrava em 2 linhas entre 901 e 1100 px) */
-@media only screen and (min-width:961px) and (max-width:1180px){.hd .wrap{gap:12px}.hd nav{gap:2px 14px;font-size:14px}.hd nav>a,.hd nav .dd>summary{padding-left:0;padding-right:0}.hd .btn{padding:0 14px;font-size:14px}}
+@media only screen and (min-width:961px) and (max-width:1180px){.hd .wrap{gap:12px}.hd nav{gap:2px 14px;font-size:14px}.hd nav>a,.hd nav .dd>summary{padding-left:0;padding-right:0}.hd .btn{padding:0 14px;font-size:14px;min-height:44px}}
 @media only screen and (max-width:960px){
 .js-nav .mtog{display:inline-flex}
 .js-nav .hd .wrap{gap:10px 12px}.js-nav .hd .btn{margin-left:auto}.js-nav .mtog{padding:0 12px}
